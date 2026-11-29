@@ -13,7 +13,7 @@ EMAIL = "safewayroofing.chimneys@gmail.com"
 ADDR = "51 Bracken Road, Dublin, D18 CV48"
 FB = "https://www.facebook.com/profile.php?id=61596233412199"
 IG = "https://www.instagram.com/safewayroofing.chimneys"
-V = "25"
+V = "26"
 e = html.escape
 
 ICON = {
@@ -348,7 +348,7 @@ def scards(r, items, numbered=True):
 <div class="sc-b"><h3>{e(s["name"])}</h3><p>{e(s["short"])}</p><span class="go">View details {ic("arrow")}</span></div></a>'''
     return out + "</div>"
 
-NAV = [("Home",""),("About","about-us/"),("Services","our-services/"),("Our Work","our-work/"),("Areas","areas-we-cover/"),("Reviews","reviews/"),("Contact","contact-us/")]
+NAV = [("Home",""),("About","about-us/"),("Services","our-services/"),("Our Work","our-work/"),("Areas","areas-we-cover/"),("Reviews","reviews/"),("Blog","blog/"),("Contact","contact-us/")]
 
 # County flags for the top bar (images in assets/img/flag-*.webp)
 def flag(slug, name, r):
@@ -407,7 +407,7 @@ def footer(r, lp=False):
 <div class="f-brand"><img src="{r}assets/img/logo.webp" width="110" height="110" alt="{e(NAME)}" loading="lazy"><p>{e(NAME)} is your local choice for roofing, guttering and chimney work in Dublin, Kildare and Wicklow.</p>
 <div class="soc"><a href="{FB}" target="_blank" rel="noopener" aria-label="Facebook">{ic("fb")}</a><a href="{IG}" target="_blank" rel="noopener" aria-label="Instagram">{ic("ig")}</a><a href="https://wa.me/{WA}" target="_blank" rel="noopener" aria-label="WhatsApp">{ic("wa")}</a></div></div>
 <div><h4>Services</h4><ul>{sv}<li><a href="{r}our-services/">All services</a></li></ul></div>
-<div><h4>Explore</h4><ul><li><a href="{r}about-us/">About us</a></li><li><a href="{r}our-work/">Our work</a></li><li><a href="{r}reviews/">Reviews</a></li><li><a href="{r}areas-we-cover/">Areas we cover</a></li><li><a href="{r}areas-we-cover/dublin/">Roofers in Dublin</a></li><li><a href="{r}areas-we-cover/kildare/">Roofers in Kildare</a></li><li><a href="{r}areas-we-cover/wicklow/">Roofers in Wicklow</a></li><li><a href="{r}contact-us/">Contact us</a></li></ul></div>
+<div><h4>Explore</h4><ul><li><a href="{r}about-us/">About us</a></li><li><a href="{r}our-work/">Our work</a></li><li><a href="{r}reviews/">Reviews</a></li><li><a href="{r}blog/">Blog</a></li><li><a href="{r}areas-we-cover/">Areas we cover</a></li><li><a href="{r}areas-we-cover/dublin/">Roofers in Dublin</a></li><li><a href="{r}areas-we-cover/kildare/">Roofers in Kildare</a></li><li><a href="{r}areas-we-cover/wicklow/">Roofers in Wicklow</a></li><li><a href="{r}contact-us/">Contact us</a></li></ul></div>
 <div><h4>Contact</h4><ul><li><a href="tel:{TEL}"><strong style="color:#fff;font-size:1.2rem">{PHONE}</strong></a></li><li><a href="mailto:{EMAIL}">{EMAIL}</a></li><li>{ADDR}</li><li>24/7 emergency line</li></ul></div>
 </div>{bot}</div></footer>''' + extras
 
@@ -695,6 +695,13 @@ def privacy(r):
 <h2>13. Changes to this policy</h2><p>We may update this policy from time to time. The latest version will always be on this page.</p><p><em>Last updated: November 2026</em></p>
 </div></section>'''
 
+SORO_EMBED = "https://app.trysoro.com/api/embed/89d8d402-80ae-4c56-8422-fbf6252e3d71"
+def blog(r):
+    return inner_hero(r,"work-roofers-laying-underlay","Blog","Roofing tips &amp; advice.","Practical advice on roofs, gutters and chimneys from the Safeway Roofing &amp; Chimneys team.",[("Blog","blog/")],btns=False) + f'''
+<section class="sec blog-sec"><div class="wrap"><div class="soro-wrap"><div id="soro-blog"></div></div></div></section>
+<script src="{SORO_EMBED}" defer></script>
+{cta_band(r,"Need a roofer?","Talk to Safeway Roofing &amp; Chimneys for a clear quote anywhere in Dublin, Kildare and Wicklow.")}'''
+
 def thanks(r):
     return f'''<section class="hero inner"><img class="hero-bg" src="{r}assets/img/safeway-van.webp" alt=""><div class="hero-stripe"></div><div class="wrap"><div>
 <span class="eyebrow">Quote request sent</span><h1>Thanks, we have <span class="red">your details.</span></h1>
@@ -799,6 +806,7 @@ for k, v in COUNTIES.items():
     page(p, f"Roofers {v[0]} | Roof Repairs, Gutters & Chimneys | Safeway Roofing", f"Roofers in {v[0]}: roof repairs, new roofs, flat roofs, gutters, fascia and chimney repairs. Fully insured with a 10 year written guarantee. Call 087 485 8556.", county_page(k), faqs=HOME_FAQ, crumbs=[("Areas We Cover","areas-we-cover/"),(v[0],p)])
 page("reviews/", "Reviews | Safeway Roofing & Chimneys", "What homeowners across Dublin, Kildare and Wicklow say about Safeway Roofing & Chimneys.", reviews, crumbs=[("Reviews","reviews/")])
 page("contact-us/", "Contact Us | Get Your Quote | Safeway Roofing & Chimneys", "Contact Safeway Roofing & Chimneys on 087 485 8556 or request a quote online. 24/7 emergency line for Dublin, Kildare and Wicklow.", contact, faqs=CONTACT_FAQ, crumbs=[("Contact Us","contact-us/")])
+page("blog/", "Blog | Roofing Tips & Advice | Safeway Roofing & Chimneys", "Roofing tips and advice from Safeway Roofing & Chimneys: roof repairs, gutters, chimneys and keeping your home dry in Dublin, Kildare and Wicklow.", blog, crumbs=[("Blog","blog/")])
 page("privacy-policy/", "Privacy Policy | Safeway Roofing & Chimneys", "How Safeway Roofing & Chimneys collects, uses and protects your personal information.", privacy, crumbs=[("Privacy Policy","privacy-policy/")])
 page("thank-you/", "Thank You | Safeway Roofing & Chimneys", "Your quote request has been sent to Safeway Roofing & Chimneys.", thanks, index=False, body_attr=" data-thanks")
 for L in LPS:

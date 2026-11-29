@@ -463,3 +463,8 @@ button.btn-ghost{background:transparent}
 /* homepage job photo shows before the intro text on phones */
 @media (max-width:860px){.split.media-first>.media{order:-1}}
 @media (max-width:560px){.badge-f{padding:10px 14px;top:16px}.badge-f b{font-size:1.45rem}.badge-f span{font-size:.68rem}}
+/* Soro blog embed */
+.blog-sec{padding-top:clamp(40px,6vw,80px)}
+.soro-wrap{max-width:1100px;margin-inline:auto;min-height:180px}
+.soro-wrap img{border-radius:var(--r-sm)}
+.soro-wrap a{color:var(--red-d)}
