@@ -13,7 +13,7 @@ EMAIL = "safewayroofing.chimneys@gmail.com"
 ADDR = "51 Bracken Road, Dublin, D18 CV48"
 FB = "https://www.facebook.com/profile.php?id=61596233412199"
 IG = "https://www.instagram.com/safewayroofing.chimneys"
-V = "26"
+V = "28"
 e = html.escape
 
 ICON = {
@@ -70,6 +70,8 @@ COUNTIES = {
 
 # --- gallery: file -> (caption, category) ---
 WORK = [
+ ("work-van-reroof-semi","Re-roof under way on a semi-detached house","roof"),
+ ("work-van-bungalow-job","Safeway van and scaffold banner on a bungalow job","roof"),
  ("work-roofers-laying-underlay","Crew laying new underlay on a tiled roof","roof"),
  ("work-roof-relay-before-after-01","Roof relay, before and after","ba"),
  ("work-white-fascia-soffit-gutter-house","New white fascia, soffit and guttering","line"),

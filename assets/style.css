@@ -468,3 +468,6 @@ button.btn-ghost{background:transparent}
 .soro-wrap{max-width:1100px;margin-inline:auto;min-height:180px}
 .soro-wrap img{border-radius:var(--r-sm)}
 .soro-wrap a{color:var(--red-d)}
+.nav a,.nav button{white-space:nowrap}
+@media (min-width:0px){.nav a,.nav button{padding:10px 9px;font-size:.92rem}.hdr .wrap{gap:14px}.hdr-cta{gap:12px}.hdr .btn{padding:11px 16px}}
+@media (max-width:1180px){.nav,.hdr-phone span{display:none}.burger{display:inline-flex}}
