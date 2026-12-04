@@ -13,7 +13,7 @@ EMAIL = "safewayroofing.chimneys@gmail.com"
 ADDR = "51 Bracken Road, Dublin, D18 CV48"
 FB = "https://www.facebook.com/profile.php?id=61596233412199"
 IG = "https://www.instagram.com/safewayroofing.chimneys"
-V = "29"
+V = "30"
 e = html.escape
 
 ICON = {
@@ -299,7 +299,7 @@ def form(r, fid, title="Get your quote", sub="Tell us about the job and we will 
 <div class="fmsg" role="alert" aria-live="polite"></div>
 <div class="fgrid">
 <div class="fld"><label for="{fid}-n">Name</label><input id="{fid}-n" name="name" autocomplete="name" placeholder="Your name" required></div>
-<div class="fld"><label for="{fid}-p">Phone</label><input id="{fid}-p" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Phone number" required></div>
+<div class="fld"><label for="{fid}-p">Phone</label><span class="tel"><span class="cc" aria-hidden="true">+353</span><input id="{fid}-p" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="16" placeholder="85 123 4567" aria-label="Phone number, after +353" required></span></div>
 <div class="fld"><label for="{fid}-e">Email (optional)</label><input id="{fid}-e" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com"></div>
 <div class="fld"><label for="{fid}-a">Area</label><input id="{fid}-a" name="area" autocomplete="address-level2" placeholder="e.g. Dundrum"></div>
 <div class="fld full"><label for="{fid}-s">Service</label><select id="{fid}-s" name="service"><option value="">Choose a service</option>{emer}{opts}<option>Other</option></select></div>

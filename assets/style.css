@@ -130,6 +130,11 @@ svg.i.f{fill:currentColor;stroke:none}
 .fld textarea{min-height:96px;resize:vertical}
 .fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 4px rgba(217,31,38,.14)}
 .fld.err input,.fld.err select{border-color:var(--red)}
+.fgrid>.fld{min-width:0}
+.tel{display:flex;align-items:stretch}
+.tel .cc{display:flex;align-items:center;padding:0 12px;border:1.5px solid var(--line);border-right:0;border-radius:12px 0 0 12px;background:var(--soft);font:700 1rem var(--body);color:var(--ink);white-space:nowrap}
+.fld .tel input{flex:1;min-width:0;border-radius:0 12px 12px 0}
+.fld.err .tel .cc{border-color:var(--red)}
 .hp{position:absolute!important;left:-9999px!important;height:0;overflow:hidden}
 .fnote{font-size:.82rem;color:var(--muted);text-align:center;margin:12px 0 0}
 .fmsg{display:none;padding:12px 14px;border-radius:12px;font-weight:600;font-size:.94rem;margin-bottom:12px}
