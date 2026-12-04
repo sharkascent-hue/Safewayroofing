@@ -471,3 +471,6 @@ button.btn-ghost{background:transparent}
 .nav a,.nav button{white-space:nowrap}
 @media (min-width:0px){.nav a,.nav button{padding:10px 9px;font-size:.92rem}.hdr .wrap{gap:14px}.hdr-cta{gap:12px}.hdr .btn{padding:11px 16px}}
 @media (max-width:1180px){.nav,.hdr-phone span{display:none}.burger{display:inline-flex}}
+/* AlmLab credit: its own centred row under the copyright, same size on every AlmLab site */
+.f-bot .credit{flex-basis:100%;width:100%;justify-content:center;margin-top:4px;font-size:.9rem}
+.f-bot .credit img{height:52px}
