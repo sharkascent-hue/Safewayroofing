@@ -3,6 +3,7 @@
 Run `python3 build.py` from this folder to regenerate every HTML page, sitemap.xml and robots.txt.
 Edit copy in the data blocks below, styles in assets/style.css, behaviour/tracking in assets/site.js."""
 import json, os, html, datetime
+from county_seo import COUNTY_SEO
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DOMAIN = "https://www.safewayroofing.ie/"
@@ -13,7 +14,7 @@ EMAIL = "safewayroofing.chimneys@gmail.com"
 ADDR = "51 Bracken Road, Dublin, D18 CV48"
 FB = "https://www.facebook.com/profile.php?id=61596233412199"
 IG = "https://www.instagram.com/safewayroofing.chimneys"
-V = "30"
+V = "31"
 e = html.escape
 
 ICON = {
@@ -637,16 +638,22 @@ def areas(r):
 
 def county_page(key):
     name, groups, pic, text = COUNTIES[key]
+    C = COUNTY_SEO[key]
     def body(r):
         cols = "".join(f'<div class="acol rv"><h3>{ic("pin")} {g}</h3><ul class="chips">' + "".join(f"<li>{a}</li>" for a in AREAS[g]) + '</ul></div>' for g in groups)
-        return inner_hero(r,pic,f"Areas we cover · {name}",f"Roofers in {name}: roofing, guttering &amp; chimney repairs.",f"Fully insured, with a 10 year written guarantee on every completed project and a 24/7 emergency line.",[("Areas We Cover","areas-we-cover/"),(name,"")], form_html=form(r, "hero-quote", title="Get your quote", sub=f"Anywhere in {name}. Tell us what you need and we will come back to you with a clear quote.", message=False)) + f'''
-<section class="sec"><div class="wrap split"><div class="rv"><span class="eyebrow">Local to {name}</span><h2>Your roofing team in <span class="red">{name}.</span></h2><p class="lead">{text}</p>
+        svc = "".join(f'<div class="card rv"><h3>{t}</h3><p>{d}</p><a class="tlink" href="{r}{u}">More about this service {ic("arrow")}</a></div>' for t,u,d in C["services"])
+        others = " · ".join(f'<a href="{r}areas-we-cover/{k}/">Roofers in {v[0]}</a>' for k,v in COUNTIES.items() if k!=key)
+        return inner_hero(r,pic,f"Areas we cover · {name}",C["h1"],"Fully insured, with a 10 year written guarantee on every completed project and a 24/7 emergency line.",[("Areas We Cover","areas-we-cover/"),(name,"")], form_html=form(r, "hero-quote", title="Get your quote", sub=f"Anywhere in {name}. Tell us what you need and we will come back to you with a clear quote.", message=False)) + f'''
+<section class="sec"><div class="wrap split"><div class="rv"><span class="eyebrow">Local to {name}</span><h2>Your roofing team in <span class="red">{name}.</span></h2>
+{"".join(f'<p{" class=lead" if k==0 else ""}>{p}</p>' for k,p in enumerate(C["intro"]))}
 {ticks(WHY,"light one")}<div class="btn-row"><a class="btn btn-red" href="#quote">Get your quote {ic("arrow")}</a><a class="btn btn-line" href="tel:{TEL}">{ic("phone")} {PHONE}</a></div></div>
 <div class="media rv">{img(r,pic,"Safeway Roofing & Chimneys at work in "+name,sm=False)}<div class="badge-f"><b>10 Year</b><span>Written guarantee</span></div></div></div></section>
-<section class="sec soft"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Towns we cover</span><h2>Where we work in {name}.</h2></div></div><div class="acols" style="grid-template-columns:repeat({len(groups)},1fr)">{cols}</div></div></section>
-<section class="sec dark"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Our services in {name}</span><h2>What we can do for your home.</h2></div><a class="btn btn-ghost" href="{r}our-services/">All services {ic("arrow")}</a></div>{scards(r, SERVICES[:8])}</div></section>
+<section class="sec soft"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Our services in {name}</span><h2>Roofing services in {name}.</h2></div><a class="btn btn-line" href="{r}our-services/">All services {ic("arrow")}</a></div><div class="grid g2 svc-list">{svc}</div></div></section>
+<section class="sec"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Towns we cover</span><h2>Where we work in {name}.</h2></div></div><div class="acols" style="grid-template-columns:repeat({len(groups)},1fr)">{cols}</div>
+<p style="margin-top:22px;color:var(--muted)">Also covering: {others}.</p></div></section>
+<section class="sec dark"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Recent work</span><h2>Recent Safeway projects.</h2></div><a class="btn btn-ghost" href="{r}our-work/">View our work {ic("arrow")}</a></div>{gallery(r,[x for x,_,_ in WORK[:8]])}</div></section>
 <section class="sec"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Customer reviews</span><h2>What our customers say.</h2></div></div>{reviews_html()}</div></section>
-<section class="sec soft"><div class="wrap"><div class="sec-head center"><span class="eyebrow">FAQ</span><h2>Common questions.</h2></div>{faq_html(HOME_FAQ)}</div></section>
+<section class="sec soft"><div class="wrap"><div class="sec-head center"><span class="eyebrow">FAQ</span><h2>Roofing in {name}: common questions.</h2></div>{faq_html(C["faq"])}</div></section>
 {quote_block(r, fid="quote-2", h=f"Request a quote in {name}")}'''
     return body
 
@@ -805,7 +812,7 @@ page("our-work/", "Our Work | Recent Roofing Projects | Safeway Roofing & Chimne
 page("areas-we-cover/", "Areas We Cover | Dublin, Kildare & Wicklow | Safeway Roofing", "Safeway Roofing & Chimneys covers North and South Dublin, Kildare and Wicklow. Check your town and request a quote.", areas, crumbs=[("Areas We Cover","areas-we-cover/")])
 for k, v in COUNTIES.items():
     p = f"areas-we-cover/{k}/"
-    page(p, f"Roofers {v[0]} | Roof Repairs, Gutters & Chimneys | Safeway Roofing", f"Roofers in {v[0]}: roof repairs, new roofs, flat roofs, gutters, fascia and chimney repairs. Fully insured with a 10 year written guarantee. Call 087 485 8556.", county_page(k), faqs=HOME_FAQ, crumbs=[("Areas We Cover","areas-we-cover/"),(v[0],p)])
+    page(p, COUNTY_SEO[k]["title"], COUNTY_SEO[k]["meta"], county_page(k), faqs=COUNTY_SEO[k]["faq"], crumbs=[("Areas We Cover","areas-we-cover/"),(v[0],p)])
 page("reviews/", "Reviews | Safeway Roofing & Chimneys", "What homeowners across Dublin, Kildare and Wicklow say about Safeway Roofing & Chimneys.", reviews, crumbs=[("Reviews","reviews/")])
 page("contact-us/", "Contact Us | Get Your Quote | Safeway Roofing & Chimneys", "Contact Safeway Roofing & Chimneys on 087 485 8556 or request a quote online. 24/7 emergency line for Dublin, Kildare and Wicklow.", contact, faqs=CONTACT_FAQ, crumbs=[("Contact Us","contact-us/")])
 page("blog/", "Blog | Roofing Tips & Advice | Safeway Roofing & Chimneys", "Roofing tips and advice from Safeway Roofing & Chimneys: roof repairs, gutters, chimneys and keeping your home dry in Dublin, Kildare and Wicklow.", blog, crumbs=[("Blog","blog/")])

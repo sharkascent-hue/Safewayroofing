@@ -479,3 +479,5 @@ button.btn-ghost{background:transparent}
 /* AlmLab credit: its own centred row under the copyright, same size on every AlmLab site */
 .f-bot .credit{flex-basis:100%;width:100%;justify-content:center;margin-top:4px;font-size:.9rem}
 .f-bot .credit img{height:52px}
+.svc-list .card h3{font-size:1.3rem;margin-bottom:8px}
+.svc-list .card p{margin-bottom:14px}
