@@ -77,4 +77,52 @@ COUNTY_SEO = {
   ("Is your work guaranteed?", "Yes. We are fully insured and every completed project comes with a 10 year written guarantee."),
  ],
 },
+
+"meath": {
+ "title": "Roofers Meath | Roof Repairs, Fascia & Gutters | Safeway Roofing",
+ "meta": "Roofers in Meath: roof repairs, fascia & soffits, gutter repairs, flat roofs and chimney repairs in Navan, Ashbourne, Ratoath, Dunboyne, Trim and Kells. Fully insured. Call 087 485 8556.",
+ "h1": "Roofers in Meath: roof repairs, fascia, gutters &amp; chimneys.",
+ "intro": [
+  "Safeway Roofing & Chimneys is a fully insured roofing contractor covering County Meath. We repair and replace roofs, fit UPVC fascia, soffits and gutters, lay flat roofs and repair chimneys for homeowners in Navan, Ashbourne, Ratoath, Dunboyne, Clonee, Dunshaughlin, Trim, Kells, Enfield, Laytown, Bettystown and Duleek.",
+  "Meath has grown fast, with large estates around Ashbourne, Ratoath, Dunboyne and Navan alongside older homes and farmhouses in Trim, Kells and the countryside. Newer estates tend to need ridge, verge and gutter work as the original mortar and fittings age, while older homes more often need slates, flashing and chimneys sorted. Whatever the job, we inspect first and give you a clear written price before we start.",
+ ],
+ "services": [
+  ("Roof repairs in Meath", "our-services/roof-repairs/", "Slipped and broken slates, cracked tiles, storm damage, and leaks around chimneys, valleys and roof lights. We find where the water is actually getting in and repair it with matching materials."),
+  ("Fascia &amp; soffits, Meath", "our-services/upvc-fascia-soffits/", "Rotten timber fascia and soffit boards replaced with UPVC in black or white, usually with new gutters fitted at the same time. Low maintenance and never needs painting."),
+  ("Gutter repairs &amp; replacement, Meath", "our-services/upvc-gutter-installation/", "Leaking joints, sagging runs and blocked downpipes repaired, or new UPVC gutter systems fitted with the right fall so rainwater drains away from your walls."),
+  ("Flat roofs, Meath", "our-services/flat-roofs/", "Flat roofs on extensions, garages, dormers and porches repaired or replaced in torch-on felt, fibreglass or rubber, with proper falls so water does not pond."),
+  ("Dry verge &amp; ridge, Meath", "our-services/elite-dry-verge-ridge/", "Cracked or missing verge and ridge mortar is common on estate houses. A dry verge and ridge system fixes the roof edge mechanically, with nothing to crack or wash out."),
+  ("Chimney repairs, Meath", "our-services/chimney-repairs/", "Repointing, new flaunching and lead flashing, and repairs to damaged chimney stacks, so the chimney is sound and stops letting water in."),
+  ("Roof cleaning &amp; drone inspections", "our-services/drone-roof-inspections/", "Moss and algae removal for tile and slate roofs, and drone roof inspections so you see HD photos of your own roof before we quote."),
+ ],
+ "faq": [
+  ("Which parts of Meath do you cover?", "Navan, Ashbourne, Ratoath, Dunboyne, Clonee, Dunshaughlin, Trim, Kells, Enfield, Athboy, Laytown, Bettystown, Stamullen and Duleek, and the areas around them."),
+  ("Do you do emergency roof repairs in Meath?", "Yes. Ring our 24/7 emergency line on 087 485 8556. We make the roof weathertight first and then book the full repair."),
+  ("Do you give written quotes?", "Yes. We inspect the roof and give you a clear written price before any work starts."),
+  ("Is your work guaranteed?", "Yes. We are fully insured and every completed project comes with a 10 year written guarantee."),
+ ],
+},
+"louth": {
+ "title": "Roofers Louth | Roof Repairs Drogheda & Dundalk | Safeway Roofing",
+ "meta": "Roofers in Louth: roof repairs, gutters, fascia & soffits, flat roofs and chimney repairs in Drogheda, Dundalk, Ardee and surrounding areas. Fully insured. Call 087 485 8556.",
+ "h1": "Roofers in Louth: roof repairs in Drogheda, Dundalk &amp; Ardee.",
+ "intro": [
+  "Safeway Roofing & Chimneys is a fully insured roofing contractor covering County Louth, including Drogheda, Dundalk, Ardee, Dunleer, Termonfeckin, Clogherhead, Tullyallen, Blackrock, Castlebellingham and Carlingford.",
+  "Homes along the Louth coast take a lot of wind and rain off the Irish Sea, which means more slipped slates, lifted ridge tiles, worn flashing and overflowing gutters. In the older streets of Drogheda and Dundalk we also see a lot of tired slate roofs and chimneys that need repointing and new lead. We repair them properly and put the price in writing before we start.",
+ ],
+ "services": [
+  ("Roof repairs in Louth", "our-services/roof-repairs/", "Slipped slates, broken tiles, storm damage and leaks around chimneys, valleys and roof lights repaired in Drogheda, Dundalk, Ardee and across the county, using matching materials."),
+  ("Gutters, fascia &amp; soffits, Louth", "our-services/upvc-gutter-installation/", "Leaking or overflowing gutters repaired or replaced with UPVC, and rotten timber fascia and soffit boards replaced with UPVC in black or white."),
+  ("Chimney repairs, Louth", "our-services/chimney-repairs/", "Chimney stacks repointed, flaunching renewed and new lead flashing fitted, so older chimneys stop letting water into the house."),
+  ("Flat roofs, Louth", "our-services/flat-roofs/", "Flat roofs on extensions, garages and dormers repaired or replaced in felt, fibreglass or rubber, laid with proper falls."),
+  ("Ridge tiles &amp; dry verge, Louth", "our-services/ridge-tile-repointing/", "Loose ridge tiles re-bedded and repointed, or fitted with a dry ridge and verge system that will not crack or wash out in exposed spots."),
+  ("Drone roof inspections, Louth", "our-services/drone-roof-inspections/", "We fly a drone over your roof and show you HD photos and video of the problem before we quote, with no ladders against your walls."),
+ ],
+ "faq": [
+  ("Which parts of Louth do you cover?", "Drogheda, Dundalk, Ardee, Dunleer, Termonfeckin, Clogherhead, Tullyallen, Blackrock, Castlebellingham, Collon and Carlingford."),
+  ("Can you come out after a storm in Louth?", "Yes. Ring our 24/7 emergency line on 087 485 8556. We make storm-damaged roofs safe and weathertight first, then carry out the full repair."),
+  ("Do you give written quotes?", "Yes. We inspect the roof and give you a clear written price before any work starts."),
+  ("Is your work guaranteed?", "Yes. We are fully insured and every completed project comes with a 10 year written guarantee."),
+ ],
+},
 }

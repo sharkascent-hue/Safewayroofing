@@ -14,7 +14,7 @@ EMAIL = "safewayroofing.chimneys@gmail.com"
 ADDR = "51 Bracken Road, Dublin, D18 CV48"
 FB = "https://www.facebook.com/profile.php?id=61596233412199"
 IG = "https://www.instagram.com/safewayroofing.chimneys"
-V = "31"
+V = "32"
 e = html.escape
 
 ICON = {
@@ -45,7 +45,7 @@ def ic(n):
 
 WHY = ["Skilled, fully insured tradespeople", "Quick response and reliable timekeeping", "Local knowledge and honest workmanship",
        "Quality materials built to last", "Clear quotes with upfront pricing"]
-WHY_P = "We offer insured roofing, guttering and chimney services across Dublin, Kildare and Wicklow, with skilled workmanship that protects your home and keeps it looking good."
+WHY_P = "We offer insured roofing, guttering and chimney services across Dublin, Meath, Louth, Kildare and Wicklow, with skilled workmanship that protects your home and keeps it looking good."
 
 REVIEWS = [
  ("Pat and his team were excellent. Fixed our leaking roof the same week we called. Fair price and very tidy work.", "Matilda Mull"),
@@ -59,6 +59,8 @@ AREAS = {
  "North Dublin": ["Phibsborough","Drumcondra","Santry","Whitehall","Ballymun","Glasnevin","Finglas","Coolock","Raheny","Clontarf","Donaghmede","Swords","Malahide","Portmarnock","Howth","Baldoyle","Beaumont","Artane","Killester","Darndale"],
  "Kildare": ["Naas","Newbridge","Kildare Town","Athy","Celbridge","Maynooth","Leixlip","Clane","Kilcullen","Sallins","Kill","Straffan","Monasterevin","Rathangan","Prosperous"],
  "Wicklow": ["Bray","Greystones","Wicklow Town","Arklow","Ashford","Newtownmountkennedy","Kilcoole","Delgany","Blessington","Baltinglass","Rathdrum","Roundwood","Shillelagh"],
+ "Meath": ["Navan","Ashbourne","Ratoath","Dunboyne","Trim","Kells","Dunshaughlin","Clonee","Enfield","Laytown","Bettystown","Stamullen","Athboy","Duleek"],
+ "Louth": ["Drogheda","Dundalk","Ardee","Dunleer","Termonfeckin","Clogherhead","Tullyallen","Blackrock","Castlebellingham","Collon","Carlingford"],
 }
 COUNTIES = {
  "dublin": ("Dublin", ["South Dublin", "North Dublin"], "work-roofers-laying-underlay",
@@ -67,6 +69,10 @@ COUNTIES = {
    "Safeway Roofing & Chimneys works throughout County Kildare, from Maynooth, Leixlip and Celbridge to Naas, Newbridge and Athy. Whether it is a slipped slate, a leaking flat roof or a full re-roof, you get a clear quote and tidy, careful work."),
  "wicklow": ("Wicklow", ["Wicklow"], "work-gable-chimney-fascia-gutter",
    "Homes in County Wicklow take plenty of wind and rain. We repair and replace roofs, guttering, fascia and chimneys from Bray and Greystones down to Arklow, and inland to Blessington and Baltinglass, with every completed project backed by our written guarantee."),
+ "meath": ("Meath", ["Meath"], "work-roofer-fitting-underlay",
+   "Safeway Roofing & Chimneys covers County Meath, from Ashbourne, Ratoath and Dunboyne to Navan, Trim and Kells."),
+ "louth": ("Louth", ["Louth"], "work-breathable-membrane-battens-tiles",
+   "Safeway Roofing & Chimneys covers County Louth, including Drogheda, Dundalk and Ardee."),
 }
 
 # --- gallery: file -> (caption, category) ---
@@ -134,9 +140,9 @@ def S(slug, name, short, img, h1, meta, intro, proc, steps, faqs, gal, nav=None)
 
 SERVICES = [
  S("new-roof-installation","New Roof Installation","New roofs built to last, using durable materials that keep the weather out.","svc-new-roof",
-   "New Roof Installation Across Dublin, Kildare & Wicklow",
-   "New roofs and re-roofs in Dublin, Kildare and Wicklow. Slate, tile and flat roofs fitted by a fully insured team, with a 10 year written guarantee.",
-   ["A new roof is one of the biggest investments you can make in your home. <strong>Safeway Roofing & Chimneys</strong> fits long-lasting, weatherproof roofs using quality materials chosen to handle Irish conditions in <strong>Dublin, Kildare and Wicklow</strong>.",
+   "New Roof Installation Across Dublin, Meath, Louth, Kildare & Wicklow",
+   "New roofs and re-roofs in Dublin, Meath, Louth, Kildare and Wicklow. Slate, tile and flat roofs fitted by a fully insured team, with a 10 year written guarantee.",
+   ["A new roof is one of the biggest investments you can make in your home. <strong>Safeway Roofing & Chimneys</strong> fits long-lasting, weatherproof roofs using quality materials chosen to handle Irish conditions in <strong>Dublin, Meath, Louth, Kildare and Wicklow</strong>.",
     "Whether you are replacing an old roof or covering a new extension, our crew works safely and carefully from start to finish. We install pitched and flat roofs, slate and tile finishes, and UPVC fascia and soffits to complete the job."],
    "Our 3-Step Installation Process",
    [("Quote & Survey","We look over your property and give you a clear quote with no obligation."),("Careful Installation","Our experienced crew fits your new roof safely and efficiently."),("Final Check","We check every detail so your new roof meets our standards and yours.")],
@@ -145,21 +151,21 @@ SERVICES = [
     ("Is the work guaranteed?","Yes. Every completed project comes with a 10 year written guarantee, and all our work is fully insured.")],
    ["work-underlay-battens-new-roof","work-breathable-membrane-battens-tiles","work-roofer-fitting-underlay","work-roof-relay-before-after-01"], nav="New Roofs"),
  S("roof-repairs","Roof Repairs","Prompt fixes for leaks, storm damage and worn or slipped tiles.","work-underlay-patch-roof-repair",
-   "Roof Repairs in Dublin, Kildare & Wicklow",
-   "Roof repairs across Dublin, Kildare and Wicklow. Leaks, slipped slates, broken tiles, flashing and storm damage fixed by a fully insured team. 24/7 emergency line.",
-   ["A roof in good shape keeps leaks, damp and structural problems away from your home. <strong>Safeway Roofing & Chimneys</strong> carries out prompt, careful roof repairs across <strong>Dublin, Kildare and Wicklow</strong>, whether the roof is pitched, flat, slate, tile or UPVC.",
-    "We deal with leaks, cracked or slipped tiles, damaged flashing, storm damage and more, using quality materials and proven methods so each repair lasts. Homeowners throughout Dublin, Kildare and Wicklow rely on us for repairs that protect their property."],
+   "Roof Repairs in Dublin, Meath, Louth, Kildare & Wicklow",
+   "Roof repairs across Dublin, Meath, Louth, Kildare and Wicklow. Leaks, slipped slates, broken tiles, flashing and storm damage fixed by a fully insured team. 24/7 emergency line.",
+   ["A roof in good shape keeps leaks, damp and structural problems away from your home. <strong>Safeway Roofing & Chimneys</strong> carries out prompt, careful roof repairs across <strong>Dublin, Meath, Louth, Kildare and Wicklow</strong>, whether the roof is pitched, flat, slate, tile or UPVC.",
+    "We deal with leaks, cracked or slipped tiles, damaged flashing, storm damage and more, using quality materials and proven methods so each repair lasts. Homeowners throughout Dublin, Meath, Louth, Kildare and Wicklow rely on us for repairs that protect their property."],
    "Our 3-Step Repair Process",
    [("Quote & Inspection","We inspect your roof to find the damage and give you a clear repair quote with no obligation."),("Skilled Repairs","Our experienced crew fixes leaks, replaces broken tiles and restores your roof safely and efficiently."),("Final Check","We inspect the finished repair carefully so it meets our standards and keeps your home protected.")],
    [("How can I tell if my roof needs repairing?","Watch for missing or cracked tiles, damp patches or stains inside, sagging sections and damaged flashing. A regular inspection helps catch problems early."),
-    ("Can you repair every type of roof?","Yes. We repair pitched, flat, slate, tile and UPVC roofing across Dublin, Kildare and Wicklow."),
+    ("Can you repair every type of roof?","Yes. We repair pitched, flat, slate, tile and UPVC roofing across Dublin, Meath, Louth, Kildare and Wicklow."),
     ("How long will a repair take?","Small repairs are often finished in a day. Larger jobs can take two to three days depending on the damage."),
     ("Is your repair work insured?","Yes. All work is fully insured and carried out by trained professionals.")],
    ["work-hip-end-tiles-mortar-flashing","work-roof-relay-before-after-02","work-reroof-blue-membrane-tiles","work-terracotta-tile-roof-valley"]),
  S("flat-roofs","Flat Roofs","Hard-wearing flat roofing that stays watertight and safe for the long term.","svc-flat-roofs",
-   "Flat Roofing in Dublin, Kildare & Wicklow",
-   "Flat roof installation and repair in Dublin, Kildare and Wicklow. Felt, fibreglass and single-ply rubber systems fitted by a fully insured team.",
-   ["Flat roofs need the right expertise to stay watertight, drain properly and last. <strong>Safeway Roofing & Chimneys</strong> installs, repairs and maintains flat roofs on homes and commercial buildings across <strong>Dublin, Kildare and Wicklow</strong>.",
+   "Flat Roofing in Dublin, Meath, Louth, Kildare & Wicklow",
+   "Flat roof installation and repair in Dublin, Meath, Louth, Kildare and Wicklow. Felt, fibreglass and single-ply rubber systems fitted by a fully insured team.",
+   ["Flat roofs need the right expertise to stay watertight, drain properly and last. <strong>Safeway Roofing & Chimneys</strong> installs, repairs and maintains flat roofs on homes and commercial buildings across <strong>Dublin, Meath, Louth, Kildare and Wicklow</strong>.",
     "From a brand-new flat roof to a repair or routine upkeep, we work carefully and tidily. We use quality felt, fibreglass and single-ply membrane systems that guard your property against leaks and water damage for years."],
    "Our 3-Step Process",
    [("Quote & Inspection","We inspect your flat roof and give you a detailed quote with no obligation."),("Skilled Installation","Our experienced crew installs or repairs your flat roof with quality materials and sound techniques."),("Final Check","We make sure your flat roof is secure and watertight and meets our high standards.")],
@@ -169,32 +175,32 @@ SERVICES = [
     ("Which flat roof systems do you fit?","We fit felt, fibreglass and single-ply rubber membrane roofs, and recommend the best option for your property and budget.")],
    ["work-garden-room-flat-roof-felt","work-damaged-flat-roof-lead-flashing-cables","work-dormer-cheek-stripped-lead"]),
  S("upvc-gutter-installation","UPVC Gutter Installation","Neat UPVC guttering fitted to carry rainwater away and protect your walls.","svc-gutters",
-   "UPVC Guttering in Dublin, Kildare & Wicklow",
-   "UPVC gutter installation, replacement and repair in Dublin, Kildare and Wicklow. Leaking or sagging gutters sorted by a fully insured local team.",
-   ["Good guttering protects your home from water damage, damp and flooding. <strong>Safeway Roofing & Chimneys</strong> fits <strong>UPVC guttering</strong> across Dublin, Kildare and Wicklow, set up securely so rainwater is carried cleanly away from your property.",
+   "UPVC Guttering in Dublin, Meath, Louth, Kildare & Wicklow",
+   "UPVC gutter installation, replacement and repair in Dublin, Meath, Louth, Kildare and Wicklow. Leaking or sagging gutters sorted by a fully insured local team.",
+   ["Good guttering protects your home from water damage, damp and flooding. <strong>Safeway Roofing & Chimneys</strong> fits <strong>UPVC guttering</strong> across Dublin, Meath, Louth, Kildare and Wicklow, set up securely so rainwater is carried cleanly away from your property.",
     "We replace old or damaged gutters and fit new UPVC systems for homes and businesses alike. Quality materials and careful fitting give you a long-lasting system that needs little upkeep."],
    "Our 3-Step Process",
    [("Survey & Quote","We look over your existing guttering and give you a clear, no-obligation quote for replacement or new fitting."),("Skilled Fitting","Our crew fits your UPVC gutters with correct alignment, secure fixings and good water flow."),("Final Check","We check the finished system carefully so it works properly, is secure and looks neat.")],
    [("Why choose UPVC gutters?","UPVC is durable, weatherproof, low maintenance and does not corrode, so it protects your home for years."),
     ("How long does fitting take?","Most gutter jobs are finished in one to two days, depending on the size of the property."),
-    ("Do you work across Dublin, Kildare and Wicklow?","Yes. We fit UPVC guttering for homeowners and businesses across all three counties."),
+    ("Do you work across Dublin, Meath, Louth, Kildare and Wicklow?","Yes. We fit UPVC guttering for homeowners and businesses across all three counties."),
     ("Can you fix leaks or blockages in existing gutters?","Yes. As well as new installs we repair leaks, replace damaged sections and get your gutters running properly again.")],
    ["work-white-fascia-gutter-brick-house-ladder","work-black-fascia-gutter-downpipes-house","work-house-fascia-gutters-ladder","work-black-downpipe-fascia-gable"], nav="UPVC Gutters"),
  S("upvc-fascia-soffits","UPVC Fascia & Soffits","Clean-looking UPVC fascias and soffits that tidy up and protect your roofline.","svc-fascia-soffits",
-   "UPVC Fascia & Soffits in Dublin, Kildare & Wicklow",
-   "UPVC fascia and soffit replacement in Dublin, Kildare and Wicklow. Low-maintenance roofline in black or white, fitted by a fully insured team.",
-   ["Well-fitted fascia and soffits keep water, pests and weather out while giving your home a neat, finished look. <strong>Safeway Roofing & Chimneys</strong> supplies and fits UPVC fascia and soffits across <strong>Dublin, Kildare and Wicklow</strong>, with precise, durable and weatherproof results.",
+   "UPVC Fascia & Soffits in Dublin, Meath, Louth, Kildare & Wicklow",
+   "UPVC fascia and soffit replacement in Dublin, Meath, Louth, Kildare and Wicklow. Low-maintenance roofline in black or white, fitted by a fully insured team.",
+   ["Well-fitted fascia and soffits keep water, pests and weather out while giving your home a neat, finished look. <strong>Safeway Roofing & Chimneys</strong> supplies and fits UPVC fascia and soffits across <strong>Dublin, Meath, Louth, Kildare and Wicklow</strong>, with precise, durable and weatherproof results.",
     "We replace tired or damaged boards and fit brand-new UPVC systems on homes and commercial buildings. Quality materials mean a long-lasting, low-maintenance finish that keeps your roof edges strong and tidy."],
    "Our 3-Step Process",
    [("Quote & Inspection","We check your existing fascia and soffits and give you a no-obligation quote for replacement or new fitting."),("Skilled Fitting","Our crew fits or replaces your UPVC fascia and soffits with careful alignment, sealing and a durable finish."),("Final Check","We check every board to make sure it is secure, weatherproof and neatly finished.")],
    [("Why replace old fascia and soffits?","Worn or damaged boards let in water and pests and can harm the roof structure. New UPVC gives lasting protection."),
     ("How long does fitting take?","Most jobs take one to two days, depending on the size of the property and the amount of work."),
     ("Is UPVC low maintenance?","Yes. UPVC is durable and weatherproof and needs far less upkeep than timber."),
-    ("Do you cover Dublin, Kildare and Wicklow?","Yes. We fit UPVC fascia and soffits across all three counties.")],
+    ("Do you cover Dublin, Meath, Louth, Kildare and Wicklow?","Yes. We fit UPVC fascia and soffits across all three counties.")],
    ["work-black-fascia-soffit-corner","work-black-fascia-soffit-gutter-render","work-white-fascia-soffit-gutter-house","work-black-fascia-soffit-tile-edge"]),
  S("chimney-repairs","Chimney Repairs","Careful chimney repairs and upkeep to keep your stack sound and safe.","svc-chimney-repairs",
-   "Chimney Repairs in Dublin, Kildare & Wicklow",
-   "Chimney repairs in Dublin, Kildare and Wicklow. Cracked brickwork, leaking flashing, repointing and rebuilds by a fully insured team with a written guarantee.",
+   "Chimney Repairs in Dublin, Meath, Louth, Kildare & Wicklow",
+   "Chimney repairs in Dublin, Meath, Louth, Kildare and Wicklow. Cracked brickwork, leaking flashing, repointing and rebuilds by a fully insured team with a written guarantee.",
    ["A sound chimney keeps your home safe and working properly. <strong>Safeway Roofing & Chimneys</strong> repairs damaged, leaking or tired chimneys so they are secure, weatherproof and protect your property.",
     "We deal with cracks, structural damage, flashing problems and leaks, and finish every repair to a standard that is safe and built to last."],
    "Our 3-Step Process",
@@ -205,9 +211,9 @@ SERVICES = [
     ("Is your chimney work insured?","Yes. Safeway Roofing & Chimneys is fully insured and every job is carried out by skilled professionals.")],
    ["work-chimney-stack-lead-flashing-01","work-chimney-stack-lead-flashing-02","work-chimney-lead-flashing-slate-roof","work-gable-chimney-fascia-gutter"]),
  S("ridge-tile-repointing","Ridge Tile Repointing","Ridge tile repointing that secures your ridge and stops leaks.","svc-ridge-tiles",
-   "Ridge Tile Repointing in Dublin, Kildare & Wicklow",
-   "Ridge tile repointing and re-bedding in Dublin, Kildare and Wicklow. Loose or leaking ridge and hip tiles secured by a fully insured team.",
-   ["The ridge is the most exposed line on your roof. When the mortar under the ridge tiles cracks or falls away, tiles work loose and rain finds a way in. <strong>Safeway Roofing & Chimneys</strong> repoints and re-beds ridge and hip tiles across <strong>Dublin, Kildare and Wicklow</strong>.",
+   "Ridge Tile Repointing in Dublin, Meath, Louth, Kildare & Wicklow",
+   "Ridge tile repointing and re-bedding in Dublin, Meath, Louth, Kildare and Wicklow. Loose or leaking ridge and hip tiles secured by a fully insured team.",
+   ["The ridge is the most exposed line on your roof. When the mortar under the ridge tiles cracks or falls away, tiles work loose and rain finds a way in. <strong>Safeway Roofing & Chimneys</strong> repoints and re-beds ridge and hip tiles across <strong>Dublin, Meath, Louth, Kildare and Wicklow</strong>.",
     "We lift what is loose, clear out the failed mortar and bed the tiles back down properly, so the ridge is secure, weatherproof and neat against the rest of the roof."],
    "Our 3-Step Process",
    [("Quote & Inspection","We check the ridge, hips and verges, show you what has failed and give you a clear quote with no obligation."),("Repoint & Re-bed","Loose tiles are lifted, old mortar is cleared and the ridge is bedded and pointed again for a firm hold."),("Final Check","We check every tile is solid and the line is tidy before we leave.")],
@@ -216,8 +222,8 @@ SERVICES = [
     ("Is there an alternative to mortar?","Yes. A dry ridge system fixes the tiles mechanically without mortar. See our Elite Dry Verge/Ridge page or ask us which suits your roof.")],
    ["work-ridge-tiles-red-mortar","work-terracotta-ridge-hip-tiles","work-hip-end-tiles-mortar-flashing"]),
  S("elite-dry-verge-ridge","Elite Dry Verge/Ridge","A low-maintenance dry system for verges and ridges that gives a neat, secure finish.","svc-dry-verge",
-   "Elite Dry Verge & Ridge in Dublin, Kildare & Wicklow",
-   "Dry verge and dry ridge systems fitted in Dublin, Kildare and Wicklow. A mortar-free, low-maintenance roof edge from a fully insured team.",
+   "Elite Dry Verge & Ridge in Dublin, Meath, Louth, Kildare & Wicklow",
+   "Dry verge and dry ridge systems fitted in Dublin, Meath, Louth, Kildare and Wicklow. A mortar-free, low-maintenance roof edge from a fully insured team.",
    ["Give the edges of your roof lasting protection with an <strong>Elite Dry Verge & Ridge</strong> system fitted by <strong>Safeway Roofing & Chimneys</strong>. It keeps water out, cuts down on maintenance and improves the look of your property.",
     "For a new roof or to replace an ageing verge or ridge, we use quality materials and careful fitting to leave a clean, low-maintenance finish that holds up for years."],
    "Our 3-Step Process",
@@ -228,21 +234,21 @@ SERVICES = [
     ("Why choose dry verge over traditional mortar?","Dry verge systems need no maintenance, last longer and resist water damage and wind uplift better than mortar, making them a cost-effective long-term choice.")],
    ["work-black-dry-verge-roof-edge-01","work-black-dry-verge-roof-edge-02","work-black-fascia-gable-dry-verge","work-black-fascia-ridge-gable-chimney"], nav="Dry Verge & Ridge"),
  S("roof-cleaning","Roof Cleaning","Gentle roof washing that removes moss and grime and helps your roof last longer.","svc-roof-cleaning",
-   "Roof Cleaning in Dublin, Kildare & Wicklow",
-   "Roof cleaning and moss removal in Dublin, Kildare and Wicklow. Safe methods for tile, slate and flat roofs from a fully insured team.",
-   ["A clean roof protects your home and keeps it looking its best. <strong>Safeway Roofing & Chimneys</strong> provides roof cleaning across <strong>Dublin, Kildare and Wicklow</strong>, clearing moss, algae, dirt and debris to bring your roof back to good health. Regular cleaning helps prevent water damage, blocked gutters and early wear, so your home stays weatherproof all year.",
+   "Roof Cleaning in Dublin, Meath, Louth, Kildare & Wicklow",
+   "Roof cleaning and moss removal in Dublin, Meath, Louth, Kildare and Wicklow. Safe methods for tile, slate and flat roofs from a fully insured team.",
+   ["A clean roof protects your home and keeps it looking its best. <strong>Safeway Roofing & Chimneys</strong> provides roof cleaning across <strong>Dublin, Meath, Louth, Kildare and Wicklow</strong>, clearing moss, algae, dirt and debris to bring your roof back to good health. Regular cleaning helps prevent water damage, blocked gutters and early wear, so your home stays weatherproof all year.",
     "Our crew works on tile, slate, flat and UPVC roofs, using safe, effective methods that extend the life of your roof and lift its appearance."],
    "Our 3-Step Process",
    [("Quote & Inspection","We check your roof for moss, algae, staining and any structural concerns before we begin."),("Safe, Careful Cleaning","Our crew removes dirt, moss and build-up using safe methods that protect your tiles and surfaces."),("Final Rinse & Check","We wash the roof down and check it is clean and clear of debris before we finish.")],
-   [("How often should I have my roof cleaned?","Most roofs in Dublin, Kildare and Wicklow benefit from cleaning every two to three years, depending on moss growth and weather."),
+   [("How often should I have my roof cleaned?","Most roofs in Dublin, Meath, Louth, Kildare and Wicklow benefit from cleaning every two to three years, depending on moss growth and weather."),
     ("Will cleaning damage my tiles?","No. We use safe, professional methods designed to protect slate, tile and flat roofs."),
     ("Do you remove all the moss and algae?","Yes. We clear moss, algae, lichen and debris, leaving the roof clean and helping slow regrowth."),
     ("Can roof cleaning help stop leaks?","It can. Clearing moss and build-up improves water flow and cuts the risk of trapped moisture that leads to leaks.")],
    ["work-house-scaffold-tower-ladders","work-scaffold-tower-ladder-house-rear","work-terracotta-tile-roof-valley"]),
  S("brick-cleaning-repointing","Brick Cleaning & Repointing","Brick cleaning and repointing to bring your brickwork back to life.","svc-brick-cleaning",
-   "Brick Cleaning & Repointing in Dublin, Kildare & Wicklow",
-   "Brick cleaning and repointing in Dublin, Kildare and Wicklow. Tired, stained or crumbling brickwork and chimney stacks restored by a fully insured team.",
-   ["Brickwork that is stained or losing its mortar looks tired and lets damp into the wall. <strong>Safeway Roofing & Chimneys</strong> cleans and repoints brickwork on house fronts, gables and chimney stacks across <strong>Dublin, Kildare and Wicklow</strong>.",
+   "Brick Cleaning & Repointing in Dublin, Meath, Louth, Kildare & Wicklow",
+   "Brick cleaning and repointing in Dublin, Meath, Louth, Kildare and Wicklow. Tired, stained or crumbling brickwork and chimney stacks restored by a fully insured team.",
+   ["Brickwork that is stained or losing its mortar looks tired and lets damp into the wall. <strong>Safeway Roofing & Chimneys</strong> cleans and repoints brickwork on house fronts, gables and chimney stacks across <strong>Dublin, Meath, Louth, Kildare and Wicklow</strong>.",
     "We rake out failed joints, repoint with a mortar that suits the brick and clean the face of the wall carefully, so the brick keeps its character and the joints keep the weather out."],
    "Our 3-Step Process",
    [("Quote & Inspection","We look at the condition of the brick and the joints and give you a clear quote with no obligation."),("Clean & Repoint","Loose mortar is raked out, joints are repointed and the brick face is cleaned with care."),("Final Check","We check the joints are full and even and leave the area clean and tidy.")],
@@ -251,9 +257,9 @@ SERVICES = [
     ("Will cleaning damage old brick?","We choose a method to suit the brick and take care to protect its face. We will talk you through the approach before we start.")],
    ["work-white-fascia-gutter-brick-house-ladder","work-chimney-stack-lead-flashing-02","work-chimney-stack-lead-flashing-01"]),
  S("painting-decorating","Painting & Decorating","Inside and out painting that refreshes your home.","svc-painting",
-   "Painting & Decorating in Dublin, Kildare & Wicklow",
-   "Interior and exterior painting and decorating in Dublin, Kildare and Wicklow. A clean, lasting finish from a fully insured local team.",
-   ["A fresh coat of paint protects your walls and changes how the whole house looks. Alongside our roofing work, <strong>Safeway Roofing & Chimneys</strong> takes on interior and exterior painting and decorating across <strong>Dublin, Kildare and Wicklow</strong>.",
+   "Painting & Decorating in Dublin, Meath, Louth, Kildare & Wicklow",
+   "Interior and exterior painting and decorating in Dublin, Meath, Louth, Kildare and Wicklow. A clean, lasting finish from a fully insured local team.",
+   ["A fresh coat of paint protects your walls and changes how the whole house looks. Alongside our roofing work, <strong>Safeway Roofing & Chimneys</strong> takes on interior and exterior painting and decorating across <strong>Dublin, Meath, Louth, Kildare and Wicklow</strong>.",
     "Good preparation is what makes paint last. We wash down, fill and prime before any colour goes on, and we protect paths, windows and planting while we work. It is a natural job to pair with new fascia, soffits and gutters while access is already up."],
    "Our 3-Step Process",
    [("Quote & Visit","We look at the surfaces, agree colours and finishes and give you a clear quote with no obligation."),("Prepare & Paint","Surfaces are cleaned, repaired and primed, then painted for an even, lasting finish."),("Final Check","We walk the job with you and leave everything clean and tidy.")],
@@ -262,9 +268,9 @@ SERVICES = [
     ("Do you prepare the walls first?","Always. Washing down, filling and priming come before painting so the finish lasts.")],
    ["work-white-fascia-soffit-gutter-house","work-black-fascia-soffit-gutter-render","work-gable-chimney-fascia-gutter"]),
  S("drone-roof-inspections","Drone Roof Inspections","HD photos and video of your roof, with no ladders and nothing missed.","svc-drone-inspection",
-   "Drone Roof Inspections in Dublin, Kildare & Wicklow",
-   "Drone roof inspections in Dublin, Kildare and Wicklow. HD photos and video, safe ladder-free surveys and clear advice from a fully insured roofing team.",
-   ["Some roof problems cannot be seen from the ground, and some roofs are awkward to reach safely. <strong>Safeway Roofing & Chimneys</strong> uses a drone to inspect roofs, chimneys and gutters across <strong>Dublin, Kildare and Wicklow</strong>, so you can see the condition of your roof for yourself.",
+   "Drone Roof Inspections in Dublin, Meath, Louth, Kildare & Wicklow",
+   "Drone roof inspections in Dublin, Meath, Louth, Kildare and Wicklow. HD photos and video, safe ladder-free surveys and clear advice from a fully insured roofing team.",
+   ["Some roof problems cannot be seen from the ground, and some roofs are awkward to reach safely. <strong>Safeway Roofing & Chimneys</strong> uses a drone to inspect roofs, chimneys and gutters across <strong>Dublin, Meath, Louth, Kildare and Wicklow</strong>, so you can see the condition of your roof for yourself.",
     "You get HD photos and video of slates, tiles, ridges, valleys, flashing and chimney stacks, followed by straight advice on what needs attention now and what can wait."],
    "Our 3-Step Process",
    [("Book a Visit","Call or send the form and we will arrange a time that suits you."),("Drone Survey","We fly the roof and capture clear photos and video of every elevation, with no ladders on your walls."),("Report & Advice","We go through what we found and give you a clear quote for any work that is needed.")],
@@ -277,7 +283,7 @@ SVC = {s["slug"]: s for s in SERVICES}
 MORE = ["Asphalt Roofs","Chimney Repairs","Felt Roofs","Fibreglass Roof","Flat Roofs","Garage Roofs","Guttering & Downpipes","Lead Roofs","Lead Work","Leaking Roofs – All Types","New Roofs & Re-Roofs","Soffits, Fascias & Cladding","Valleys & Gullies","Pitched Roofs","Pointing","Porch Roofs","Roof Flashing","Roof Lights","Roof Repairs","Roof Window Repairs","Roof Window Installs","Roofing Carpentry","Roof Inspections & Reports","Roof Insulation","Shed Roofs","Single Ply Rubber Roof","Slate & Tiled Roofs"]
 HOME_FAQ = [
  ("How much does a new roof cost?","The price depends on the roof’s size, materials and style. Get in touch for a clear quote based on your home."),
- ("Can you handle emergency roof or gutter repairs?","Yes. We respond quickly to urgent roof, gutter and chimney problems across Dublin, Kildare and Wicklow, and make the area safe and weather-tight."),
+ ("Can you handle emergency roof or gutter repairs?","Yes. We respond quickly to urgent roof, gutter and chimney problems across Dublin, Meath, Louth, Kildare and Wicklow, and make the area safe and weather-tight."),
  ("Do you offer quotes and inspections?","Yes. We will look at your roof, gutters or chimney and give you a clear quote. Get in touch to arrange a visit."),
  ("Is your work insured and guaranteed?","Yes. Our work is fully insured, and every completed project comes with a 10 year written guarantee."),
 ]
@@ -340,7 +346,7 @@ LB = '<div class="lb" id="lb" role="dialog" aria-label="Photo viewer"><button cl
 def steps_html(steps):
     return '<div class="grid g3">' + "".join(f'<div class="card step rv"><span class="n">{i+1:02d}</span><h3>{e(t)}</h3><p>{e(p)}</p></div>' for i,(t,p) in enumerate(steps)) + "</div>"
 
-def cta_band(r, h="Ready for a quote?", p="Contact Safeway Roofing & Chimneys for roofing, guttering or chimney work anywhere in Dublin, Kildare and Wicklow. Our insured team offers quick, dependable service suited to your home."):
+def cta_band(r, h="Ready for a quote?", p="Contact Safeway Roofing & Chimneys for roofing, guttering or chimney work anywhere in Dublin, Meath, Louth, Kildare and Wicklow. Our insured team offers quick, dependable service suited to your home."):
     return f'''<section class="cta-band"><div class="wrap"><div><h2>{h}</h2><p>{p}</p></div>
 <div class="btn-row" style="margin:0"><a class="btn btn-red" href="{r}contact-us/#quote">Get your quote {ic("arrow")}</a><a class="btn btn-ghost" href="tel:{TEL}">{ic("phone")} Call {PHONE}</a></div></div></section>'''
 
@@ -358,7 +364,7 @@ def flag(slug, name, r):
     return (f'<span class="flag" title="{name}"><img src="{r}assets/img/flag-{slug}-sm.webp" width="33" height="22" alt="" decoding="async">'
             f'<span>{name}</span></span>')
 def FLAGS(r):
-    return ('<span class="tb-flags" role="img" aria-label="Serving Dublin, Kildare and Wicklow">'
+    return ('<span class="tb-flags" role="img" aria-label="Serving Dublin, Meath, Louth, Kildare and Wicklow">'
             + flag("dublin", "Dublin", r) + flag("kildare", "Kildare", r) + flag("wicklow", "Wicklow", r) + '</span>')
 
 def header(r, path, lp=False):
@@ -407,7 +413,7 @@ def footer(r, lp=False):
         return CERTS(r) + f'<footer class="ftr" style="padding-top:0"><div class="wrap">{bot.replace("margin-top:50px","")}</div></footer>' .replace('class="f-bot"','class="f-bot" style="margin-top:0;border-top:0"') + extras
     sv = "".join(f'<li><a href="{r}our-services/{s["slug"]}/">{e(s["nav"])}</a></li>' for s in SERVICES[:8])
     return CERTS(r) + f'''<footer class="ftr"><div class="wrap"><div class="cols">
-<div class="f-brand"><img src="{r}assets/img/logo.webp" width="110" height="110" alt="{e(NAME)}" loading="lazy"><p>{e(NAME)} is your local choice for roofing, guttering and chimney work in Dublin, Kildare and Wicklow.</p>
+<div class="f-brand"><img src="{r}assets/img/logo.webp" width="110" height="110" alt="{e(NAME)}" loading="lazy"><p>{e(NAME)} is your local choice for roofing, guttering and chimney work in Dublin, Meath, Louth, Kildare and Wicklow.</p>
 <div class="soc"><a href="{FB}" target="_blank" rel="noopener" aria-label="Facebook">{ic("fb")}</a><a href="{IG}" target="_blank" rel="noopener" aria-label="Instagram">{ic("ig")}</a><a href="https://wa.me/{WA}" target="_blank" rel="noopener" aria-label="WhatsApp">{ic("wa")}</a></div></div>
 <div><h4>Services</h4><ul>{sv}<li><a href="{r}our-services/">All services</a></li></ul></div>
 <div><h4>Explore</h4><ul><li><a href="{r}about-us/">About us</a></li><li><a href="{r}our-work/">Our work</a></li><li><a href="{r}reviews/">Reviews</a></li><li><a href="{r}blog/">Blog</a></li><li><a href="{r}areas-we-cover/">Areas we cover</a></li><li><a href="{r}areas-we-cover/dublin/">Roofers in Dublin</a></li><li><a href="{r}areas-we-cover/kildare/">Roofers in Kildare</a></li><li><a href="{r}areas-we-cover/wicklow/">Roofers in Wicklow</a></li><li><a href="{r}contact-us/">Contact us</a></li></ul></div>
@@ -449,7 +455,7 @@ def page(path, title, desc, body, lp=False, faqs=None, crumbs=None, index=True, 
     ld = [{"@context":"https://schema.org","@type":"RoofingContractor","name":NAME,"url":DOMAIN,"telephone":TEL,"email":EMAIL,
            "image":DOMAIN+"assets/img/og.jpg","logo":DOMAIN+"assets/img/logo-512.png",
            "address":{"@type":"PostalAddress","streetAddress":"51 Bracken Road","addressLocality":"Dublin","postalCode":"D18 CV48","addressCountry":"IE"},
-           "areaServed":["Dublin","Kildare","Wicklow"],"sameAs":[FB,IG]}]
+           "areaServed":["Dublin","Meath","Louth","Kildare","Wicklow"],"sameAs":[FB,IG]}]
     if faqs:
         ld.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs]})
     if crumbs:
@@ -523,10 +529,10 @@ def home(r):
     acols = "".join(f'<div class="acol rv"><h3>{ic("pin")} {k}</h3><ul class="chips">' + "".join(f"<li>{a}</li>" for a in v[:12]) + f'<li>+ more</li></ul></div>' for k, v in AREAS.items())
     return f'''<section class="hero hero-video"><video class="hero-bg" autoplay muted loop playsinline preload="auto" poster="{r}assets/img/safeway-van.webp" aria-hidden="true"><source src="{r}assets/video/hero.mp4?v=3" type="video/mp4"></video><div class="hero-stripe"></div>
 <div class="wrap"><div>
-<span class="pill"><span class="stars">★★★★★</span> Trusted by homeowners in Dublin, Kildare &amp; Wicklow</span><br>
+<span class="pill"><span class="stars">★★★★★</span> Trusted by homeowners in Dublin, Meath, Louth, Kildare &amp; Wicklow</span><br>
 <span class="eyebrow">Roofing · Guttering · Chimneys</span>
 <h1>Dependable roofing, guttering &amp; chimney care <span class="red">you can trust.</span></h1>
-<p class="sub">{e(NAME)} looks after roofs, gutters and chimneys for homeowners across Dublin, Kildare and Wicklow. Expect prompt, tidy, fairly priced work from a fully insured team that keeps your home dry and secure.</p>
+<p class="sub">{e(NAME)} looks after roofs, gutters and chimneys for homeowners across Dublin, Meath, Louth, Kildare and Wicklow. Expect prompt, tidy, fairly priced work from a fully insured team that keeps your home dry and secure.</p>
 {ticks(["Fully insured team","10 year written guarantee","24/7 emergency line","Clear, upfront quotes"])}
 <div class="btn-row"><a class="btn btn-ghost" href="tel:{TEL}">{ic("phone")} 24/7 Emergency: {PHONE}</a><a class="btn btn-ghost" href="{r}our-work/">View our work</a></div>
 </div>
@@ -535,7 +541,7 @@ def home(r):
 <div class="mq" aria-hidden="true"><div class="mq-t">{mq}{mq}</div></div>
 
 <section class="sec"><div class="wrap split media-first"><div class="rv"><span class="eyebrow">Meet Safeway</span><h2>Roofing &amp; guttering help right when your home <span class="red">needs it.</span></h2>
-<p class="lead">{e(NAME)} is a local roofing and chimney specialist covering Dublin, Kildare and Wicklow, with expertise in roofs, gutters and chimney repairs.</p>
+<p class="lead">{e(NAME)} is a local roofing and chimney specialist covering Dublin, Meath, Louth, Kildare and Wicklow, with expertise in roofs, gutters and chimney repairs.</p>
 <p>Our insured, experienced team handles new roofs, repairs, flat roofing, UPVC fascia and soffits, guttering and chimney work, always aiming for sturdy, weatherproof results that look great. Beyond the roof itself, we also take on ridge tile repointing, brick cleaning and repointing, and interior and exterior painting and decorating.</p>
 <div class="grid g2" style="margin-top:26px"><div class="card"><div class="ic">{ic("shield")}</div><h3>Skilled &amp; insured</h3><p>Our insured, experienced crew delivers high-standard roofing, guttering and chimney work.</p></div>
 <div class="card"><div class="ic">{ic("clock")}</div><h3>Quick to respond</h3><p>From sudden leaks to planned upgrades, we arrive on time and finish the job properly.</p></div></div>
@@ -558,14 +564,14 @@ def home(r):
 {steps_html([("Request your quote","Call, email or send the online form and we’ll give you a clear quote suited to your property."),("We assess the job","A member of our team looks over your roof, gutters or chimney and recommends the most sensible fix."),("Work done properly","We finish on schedule using quality materials, leaving your home secure, weatherproof and looking good.")])}</div></section>
 
 <section class="sec soft"><div class="wrap split flip"><div class="media tall rv">{img(r,"work-white-fascia-soffit-gutter-house","New fascia, soffit and guttering fitted by Safeway",sm=False)}</div>
-<div class="rv"><span class="eyebrow">Why Safeway</span><h2>Why Safeway Roofing &amp; Chimneys.</h2><p class="lead">{e(NAME)} covers roofing, guttering and chimney jobs throughout Dublin, Kildare and Wicklow. Our skilled, insured crew delivers dependable results that protect your home and improve its appearance.</p>
+<div class="rv"><span class="eyebrow">Why Safeway</span><h2>Why Safeway Roofing &amp; Chimneys.</h2><p class="lead">{e(NAME)} covers roofing, guttering and chimney jobs throughout Dublin, Meath, Louth, Kildare and Wicklow. Our skilled, insured crew delivers dependable results that protect your home and improve its appearance.</p>
 {ticks(["Qualified, fully insured tradespeople","Prompt response and punctual service","Quality materials for lasting results","Clear, upfront quotes with clear pricing","10 year written guarantee with every completed project","VAT registered business"],"light one")}
 <div class="trust" style="margin-top:26px"><img src="{r}assets/img/cro-registered.webp" alt="Companies Registration Office" loading="lazy" style="width:120px"><img src="{r}assets/img/guild-master-craftsmen.webp" alt="National Guild of Master Craftsmen" loading="lazy"><span style="font-weight:600;max-width:24ch">CRO registered · National Guild of Master Craftsmen</span></div>
 <div class="btn-row"><a class="btn btn-red" href="{r}contact-us/#quote">Get your quote {ic("arrow")}</a></div></div></div></section>
 
 <section class="sec dark"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Customer reviews</span><h2>What our customers say.</h2></div><a class="btn btn-ghost" href="{r}reviews/">Read more reviews {ic("arrow")}</a></div>{reviews_html()}</div></section>
 
-<section class="sec"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Areas we cover</span><h2>Dublin, Kildare &amp; Wicklow.</h2></div>
+<section class="sec"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Areas we cover</span><h2>Dublin, Meath, Louth, Kildare &amp; Wicklow.</h2></div>
 <div><p style="margin:0;font-weight:600">Do we cover your area?</p><form class="acheck" data-area style="margin-top:8px"><input name="q" aria-label="Your town or area" placeholder="Type your town, e.g. Naas"><button class="btn btn-red" type="submit">Check</button></form><p class="acheck-out" aria-live="polite"></p></div></div>
 <div class="acols">{acols}</div><div class="btn-row"><a class="btn btn-line" href="{r}areas-we-cover/">See every area we cover {ic("arrow")}</a></div>
 <script type="application/json" id="area-data">{areas_json}</script></div></section>
@@ -574,9 +580,9 @@ def home(r):
 {cta_band(r)}'''
 
 def about(r):
-    return inner_hero(r,"safeway-van","About us","Dependable roofing, guttering &amp; chimney specialists.","Looking after roofs, gutters and chimneys for homeowners across Dublin, Kildare and Wicklow.",[("About Us","about-us/")]) + f'''
+    return inner_hero(r,"safeway-van","About us","Dependable roofing, guttering &amp; chimney specialists.","Looking after roofs, gutters and chimneys for homeowners across Dublin, Meath, Louth, Kildare and Wicklow.",[("About Us","about-us/")]) + f'''
 <section class="sec"><div class="wrap split"><div class="rv"><span class="eyebrow">Who we are</span><h2>Tidy, careful work on <span class="red">every job.</span></h2>
-<p class="lead">{e(NAME)} looks after roofs, gutters and chimneys for homeowners in Dublin, Kildare and Wicklow.</p>
+<p class="lead">{e(NAME)} looks after roofs, gutters and chimneys for homeowners in Dublin, Meath, Louth, Kildare and Wicklow.</p>
 <p>Our insured crew takes pride in tidy, careful work on every job, from new roofs and repairs to flat roofing, UPVC gutters, fascia and soffits, and chimney work.</p>
 <p>We also handle ridge tile repointing, brick cleaning and repointing, and painting and decorating inside and out.</p>
 <p>Every quote is clear and upfront, so you know exactly where you stand before we start.</p>
@@ -586,7 +592,7 @@ def about(r):
 <div class="rv"><span class="eyebrow">Our aim</span><h2>Keep your home dry, safe and well looked after.</h2>
 <p class="lead">Our aim at {e(NAME)} is simple: keep your home dry, safe and well looked after.</p>
 <p>We build every job to last, paying close attention to safety, detail and a clean finish. Good materials and careful workmanship mean results that stand up to Irish weather.</p>
-<p>We want to be the first call homeowners across Dublin, Kildare and Wicklow make when their roof, guttering or chimney needs attention.</p></div></div></section>
+<p>We want to be the first call homeowners across Dublin, Meath, Louth, Kildare and Wicklow make when their roof, guttering or chimney needs attention.</p></div></div></section>
 <section class="sec"><div class="wrap"><div class="sec-head center"><span class="eyebrow">How it works</span><h2>From first call to finished job.</h2></div>
 {steps_html([("Request a quote","Call, email or use our online form and we will arrange a clear quote to suit your property."),("Careful inspection","We inspect your roof, gutters or chimney properly, then talk you through the best option and a clear price."),("Prompt, tidy work","The job is finished on schedule with quality materials, leaving your home secure, weatherproof and looking its best.")])}</div></section>
 {why_block(r,"work-gable-chimney-fascia-gutter","Finished gable, chimney and roofline")}
@@ -594,7 +600,7 @@ def about(r):
 {quote_block(r)}'''
 
 def services_index(r):
-    return inner_hero(r,"work-underlay-battens-new-roof","Our services","Roofing, guttering &amp; chimney services for your home.","Everything from a slipped slate to a full new roof, carried out by one fully insured team across Dublin, Kildare and Wicklow.",[("Our Services","our-services/")]) + f'''
+    return inner_hero(r,"work-underlay-battens-new-roof","Our services","Roofing, guttering &amp; chimney services for your home.","Everything from a slipped slate to a full new roof, carried out by one fully insured team across Dublin, Meath, Louth, Kildare and Wicklow.",[("Our Services","our-services/")]) + f'''
 <section class="sec"><div class="wrap">{scards(r, SERVICES)}</div></section>
 <section class="sec soft"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">More of what we do</span><h2>If it is on your roof, we can help.</h2></div></div>
 <ul class="list2">{"".join(f"<li>{e(m)}</li>" for m in MORE)}</ul></div></section>
@@ -620,7 +626,7 @@ def service_page(s):
 
 def work(r):
     f = "".join(f'<button type="button" data-f="{k}" aria-pressed="{"true" if k=="all" else "false"}">{e(n)}</button>' for k,n in CATS)
-    return inner_hero(r,"work-breathable-membrane-battens-tiles","Our work","Recent Safeway projects.","Real jobs from around Dublin, Kildare and Wicklow: re-roofs, repairs, chimneys, flat roofs and new roofline.",[("Our Work","our-work/")],btns=False) + f'''
+    return inner_hero(r,"work-breathable-membrane-battens-tiles","Our work","Recent Safeway projects.","Real jobs from around Dublin, Meath, Louth, Kildare and Wicklow: re-roofs, repairs, chimneys, flat roofs and new roofline.",[("Our Work","our-work/")],btns=False) + f'''
 <section class="sec"><div class="wrap"><div class="filters" role="group" aria-label="Filter photos">{f}</div>{gallery(r,[x for x,_,_ in WORK])}
 <p class="fnote" style="margin-top:16px">Tap a photo to see it full size.</p></div></section>
 {cta_band(r,"Want your roof to look like this?","Send us a few photos or tell us what is wrong and we will come back with a clear quote.")}'''
@@ -628,7 +634,7 @@ def work(r):
 def areas(r):
     cols = "".join(f'<div class="acol rv"><h3>{ic("pin")} {k}</h3><ul class="chips">' + "".join(f"<li>{a}</li>" for a in v) + '</ul></div>' for k, v in AREAS.items())
     cards = "".join(f'<a class="scard rv" style="aspect-ratio:4/3" href="{r}areas-we-cover/{k}/">{img(r,v[2],"Roofers in "+v[0])}<div class="sc-b"><h3>Roofers in {v[0]}</h3><span class="go">View area {ic("arrow")}</span></div></a>' for k,v in COUNTIES.items())
-    return inner_hero(r,"work-house-scaffold-tower-ladders","Areas we cover","Roofing, guttering &amp; chimney work across Dublin, Kildare &amp; Wicklow.","Based in Dublin 18 and on the road every day across all three counties.",[("Areas We Cover","areas-we-cover/")]) + f'''
+    return inner_hero(r,"work-house-scaffold-tower-ladders","Areas we cover","Roofing, guttering &amp; chimney work across Dublin, Meath, Louth, Kildare &amp; Wicklow.","Based in Dublin 18 and on the road every day across all three counties.",[("Areas We Cover","areas-we-cover/")]) + f'''
 <section class="sec"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Do we cover you?</span><h2>Check your area.</h2></div>
 <div><form class="acheck" data-area><input name="q" aria-label="Your town or area" placeholder="Type your town, e.g. Greystones"><button class="btn btn-red" type="submit">Check</button></form><p class="acheck-out" aria-live="polite"></p></div></div>
 <div class="acols">{cols}</div><script type="application/json" id="area-data">{json.dumps(AREAS, ensure_ascii=False)}</script>
@@ -647,7 +653,7 @@ def county_page(key):
 <section class="sec"><div class="wrap split"><div class="rv"><span class="eyebrow">Local to {name}</span><h2>Your roofing team in <span class="red">{name}.</span></h2>
 {"".join(f'<p{" class=lead" if k==0 else ""}>{p}</p>' for k,p in enumerate(C["intro"]))}
 {ticks(WHY,"light one")}<div class="btn-row"><a class="btn btn-red" href="#quote">Get your quote {ic("arrow")}</a><a class="btn btn-line" href="tel:{TEL}">{ic("phone")} {PHONE}</a></div></div>
-<div class="media rv">{img(r,pic,"Safeway Roofing & Chimneys at work in "+name,sm=False)}<div class="badge-f"><b>10 Year</b><span>Written guarantee</span></div></div></div></section>
+<div class="media rv">{img(r,pic,"Roofing work by Safeway Roofing & Chimneys",sm=False)}<div class="badge-f"><b>10 Year</b><span>Written guarantee</span></div></div></div></section>
 <section class="sec soft"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Our services in {name}</span><h2>Roofing services in {name}.</h2></div><a class="btn btn-line" href="{r}our-services/">All services {ic("arrow")}</a></div><div class="grid g2 svc-list">{svc}</div></div></section>
 <section class="sec"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Towns we cover</span><h2>Where we work in {name}.</h2></div></div><div class="acols" style="grid-template-columns:repeat({len(groups)},1fr)">{cols}</div>
 <p style="margin-top:22px;color:var(--muted)">Also covering: {others}.</p></div></section>
@@ -658,7 +664,7 @@ def county_page(key):
     return body
 
 def reviews(r):
-    return inner_hero(r,"work-white-fascia-soffit-gutter-house","Reviews","What our customers say.","Homeowners across Dublin, Kildare and Wicklow on the work we have done for them.",[("Reviews","reviews/")],btns=False) + f'''
+    return inner_hero(r,"work-white-fascia-soffit-gutter-house","Reviews","What our customers say.","Homeowners across Dublin, Meath, Louth, Kildare and Wicklow on the work we have done for them.",[("Reviews","reviews/")],btns=False) + f'''
 <section class="sec"><div class="wrap">{reviews_html(4,"g2")}
 <div class="card" style="margin-top:26px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap"><div><h3>Had work done by Safeway?</h3><p>We would love to hear how it went. Leave us a review or message us on Facebook or Instagram.</p></div>
 <div class="btn-row" style="margin:0"><a class="btn btn-line" href="{FB}" target="_blank" rel="noopener">{ic("fb")} Facebook</a><a class="btn btn-line" href="{IG}" target="_blank" rel="noopener">{ic("ig")} Instagram</a></div></div></div></section>
@@ -667,7 +673,7 @@ def reviews(r):
 
 CONTACT_FAQ = [
  ("How much will a new roof cost?","The price depends on the size of your roof, the materials you choose and how complex the job is. Get in touch and we will arrange a clear quote for your home."),
- ("Can you attend urgent roof or gutter problems?","Yes. We respond quickly to leaks, damaged gutters and chimney problems across Dublin, Kildare and Wicklow, and make the area safe and weather-tight."),
+ ("Can you attend urgent roof or gutter problems?","Yes. We respond quickly to leaks, damaged gutters and chimney problems across Dublin, Meath, Louth, Kildare and Wicklow, and make the area safe and weather-tight."),
  ("Do you offer quotes and inspections?","Yes. We will look at your roof, gutters or chimney and give you a clear quote. Get in touch to arrange a visit."),
  ("Are you insured and do you stand behind your work?","Yes. Safeway Roofing & Chimneys is fully insured and every job is completed to a high standard that we are happy to stand behind."),
 ]
@@ -709,7 +715,7 @@ def blog(r):
     return inner_hero(r,"work-roofers-laying-underlay","Blog","Roofing tips &amp; advice.","Practical advice on roofs, gutters and chimneys from the Safeway Roofing &amp; Chimneys team.",[("Blog","blog/")],btns=False) + f'''
 <section class="sec blog-sec"><div class="wrap"><div class="soro-wrap"><div id="soro-blog"></div></div></div></section>
 <script src="{SORO_EMBED}" defer></script>
-{cta_band(r,"Need a roofer?","Talk to Safeway Roofing &amp; Chimneys for a clear quote anywhere in Dublin, Kildare and Wicklow.")}'''
+{cta_band(r,"Need a roofer?","Talk to Safeway Roofing &amp; Chimneys for a clear quote anywhere in Dublin, Meath, Louth, Kildare and Wicklow.")}'''
 
 def thanks(r):
     return f'''<section class="hero inner"><img class="hero-bg" src="{r}assets/img/safeway-van.webp" alt=""><div class="hero-stripe"></div><div class="wrap"><div>
@@ -727,11 +733,11 @@ LPS = [
     [("tool","Leaks found and fixed","We inspect the roof to find where the water is getting in, then repair that, not just the stain."),("doc","Clear quote first","You get a clear repair quote with no obligation before anything starts."),("shield","Repairs that last","Quality materials and proven methods, backed by our written guarantee.")],
     SVC["roof-repairs"]["gal"], SVC["roof-repairs"]["faqs"],
     "Roof Repairs Dublin | Fully Insured, 10 Year Guarantee | Safeway Roofing","Roof repairs in Dublin from a fully insured local team. Leaks, slates, tiles and flashing fixed. Request your quote or call 087 485 8556."),
- LP("emergency-roof-repairs","Emergency roof repairs","Emergency roof repairs. <span class='red'>Call us 24/7.</span>","Water coming in or storm damage? Ring now. We respond quickly across Dublin, Kildare and Wicklow and make the area safe and weather-tight.","Emergency repair","work-roof-strip-out-chimney-insulation",
-    ["24/7 emergency line","Quick response","Fully insured team","Dublin, Kildare & Wicklow"],
+ LP("emergency-roof-repairs","Emergency roof repairs","Emergency roof repairs. <span class='red'>Call us 24/7.</span>","Water coming in or storm damage? Ring now. We respond quickly across Dublin, Meath, Louth, Kildare and Wicklow and make the area safe and weather-tight.","Emergency repair","work-roof-strip-out-chimney-insulation",
+    ["24/7 emergency line","Quick response","Fully insured team","Dublin, Meath, Louth, Kildare & Wicklow"],
     [("clock","Quick to respond","From sudden leaks to storm damage, we arrive on time and get the roof weather-tight."),("tool","Proper repair to follow","Once your home is safe we quote clearly for the lasting repair."),("shield","Insured and guaranteed","Fully insured, with a 10 year written guarantee on every completed project.")],
     ["work-underlay-patch-roof-repair","work-hip-end-tiles-mortar-flashing","work-roof-relay-before-after-02","work-chimney-stack-lead-flashing-01"], [HOME_FAQ[1]]+SVC["roof-repairs"]["faqs"][:2],
-    "Emergency Roof Repairs Dublin | 24/7 Line | Safeway Roofing","Emergency roof repairs across Dublin, Kildare and Wicklow. Leaks and storm damage made safe fast by a fully insured team. Call 087 485 8556."),
+    "Emergency Roof Repairs Dublin | 24/7 Line | Safeway Roofing","Emergency roof repairs across Dublin, Meath, Louth, Kildare and Wicklow. Leaks and storm damage made safe fast by a fully insured team. Call 087 485 8556."),
  LP("chimney-repairs-dublin","Chimney repairs Dublin","Chimney repairs in Dublin you can <span class='red'>rely on.</span>","Cracked brickwork, crumbling mortar, leaking flashing and unsafe stacks repaired by a fully insured team.","Chimney Repairs","svc-chimney-repairs",
     ["Fully insured team",G,"Lead flashing & repointing","Clear, upfront quotes"],
     [("home","Sound and safe","We repair cracks, damaged brickwork and structural problems so the stack is secure."),("tool","Leaks stopped","Properly sealed flashing, brickwork and mortar keep water out."),("doc","Clear quote first","We inspect, pinpoint the problems and quote with no obligation.")],
@@ -742,33 +748,33 @@ LPS = [
     [("home","Extensions to garden rooms","Flat roofs installed, repaired and maintained on homes and commercial buildings."),("tool","The right system","We recommend the best option for your property and budget."),("shield","Built to last","Correct waterproofing, good drainage and quality materials keep water out.")],
     SVC["flat-roofs"]["gal"], SVC["flat-roofs"]["faqs"],
     "Flat Roofing Dublin | Repairs & New Flat Roofs | Safeway Roofing","Flat roof repairs and new flat roofs in Dublin. Felt, fibreglass and rubber systems from a fully insured team. Call 087 485 8556."),
- LP("gutters-fascia-soffits","Gutters, fascia & soffits","New gutters, fascia &amp; soffits, <span class='red'>neatly fitted.</span>","Leaking, sagging or rotten roofline replaced with low-maintenance UPVC in black or white, across Dublin, Kildare and Wicklow.","UPVC Gutter Installation","svc-gutters",
+ LP("gutters-fascia-soffits","Gutters, fascia & soffits","New gutters, fascia &amp; soffits, <span class='red'>neatly fitted.</span>","Leaking, sagging or rotten roofline replaced with low-maintenance UPVC in black or white, across Dublin, Meath, Louth, Kildare and Wicklow.","UPVC Gutter Installation","svc-gutters",
     ["Black or white UPVC",G,"Fully insured team","Most jobs done in 1 to 2 days"],
     [("home","Protects your walls","Rainwater is carried cleanly away from your property."),("tool","Repairs or full replacement","We fix leaks, replace damaged sections or fit a complete new system."),("shield","Low maintenance","UPVC is durable, weatherproof and does not corrode.")],
     ["work-white-fascia-soffit-gutter-house","work-black-fascia-gutter-downpipes-house","work-black-fascia-soffit-corner","work-white-fascia-gutter-brick-house-ladder"], SVC["upvc-gutter-installation"]["faqs"][:2]+SVC["upvc-fascia-soffits"]["faqs"][:2],
-    "Gutters, Fascia & Soffits Dublin | UPVC Fitted | Safeway Roofing","UPVC gutters, fascia and soffits supplied and fitted in Dublin, Kildare and Wicklow by a fully insured team. Call 087 485 8556."),
+    "Gutters, Fascia & Soffits Dublin | UPVC Fitted | Safeway Roofing","UPVC gutters, fascia and soffits supplied and fitted in Dublin, Meath, Louth, Kildare and Wicklow by a fully insured team. Call 087 485 8556."),
  LP("new-roof-dublin","New roofs & re-roofing","A new roof, <span class='red'>built to last.</span>","Full re-roofs and new roofs in slate and tile, with breathable membrane, new battens and UPVC roofline to finish.","New Roof Installation","svc-new-roof",
     [G,"Fully insured team","Slate, tile & flat roofs","Clear, upfront quotes"],
     [("doc","Survey and clear quote","We look over your property and give you a clear quote with no obligation."),("home","Careful installation","Our experienced crew fits your new roof safely and efficiently."),("shield","Guaranteed in writing","Every completed project comes with a 10 year written guarantee.")],
     SVC["new-roof-installation"]["gal"], SVC["new-roof-installation"]["faqs"],
-    "New Roofs & Re-Roofing Dublin | 10 Year Guarantee | Safeway Roofing","New roofs and re-roofs in Dublin, Kildare and Wicklow. Slate, tile and flat roofs from a fully insured team. Call 087 485 8556."),
- LP("roof-cleaning","Roof cleaning","Roof cleaning &amp; <span class='red'>moss removal.</span>","Moss, algae and grime cleared safely from tile, slate and flat roofs across Dublin, Kildare and Wicklow.","Roof Cleaning","svc-roof-cleaning",
+    "New Roofs & Re-Roofing Dublin | 10 Year Guarantee | Safeway Roofing","New roofs and re-roofs in Dublin, Meath, Louth, Kildare and Wicklow. Slate, tile and flat roofs from a fully insured team. Call 087 485 8556."),
+ LP("roof-cleaning","Roof cleaning","Roof cleaning &amp; <span class='red'>moss removal.</span>","Moss, algae and grime cleared safely from tile, slate and flat roofs across Dublin, Meath, Louth, Kildare and Wicklow.","Roof Cleaning","svc-roof-cleaning",
     ["Safe methods for your tiles","Fully insured team","Gutters left clear","Clear, upfront quotes"],
     [("home","Looks like new","Clearing moss and staining lifts the look of the whole house."),("tool","Protects the roof","Regular cleaning helps prevent water damage, blocked gutters and early wear."),("shield","Done safely","Safe, professional methods designed to protect slate, tile and flat roofs.")],
     SVC["roof-cleaning"]["gal"]+["work-ridge-tiles-red-mortar"], SVC["roof-cleaning"]["faqs"],
-    "Roof Cleaning & Moss Removal Dublin | Safeway Roofing","Roof cleaning and moss removal in Dublin, Kildare and Wicklow from a fully insured team. Request your quote or call 087 485 8556."),
+    "Roof Cleaning & Moss Removal Dublin | Safeway Roofing","Roof cleaning and moss removal in Dublin, Meath, Louth, Kildare and Wicklow from a fully insured team. Request your quote or call 087 485 8556."),
  LP("roofers-dublin","Roofers Dublin","Roofers in Dublin for repairs, gutters &amp; <span class='red'>chimneys.</span>","Local, fully insured roofers covering all of Dublin, north and south. Leaks, slates, flat roofs, new roofs, gutters and chimneys, with a clear quote before any work starts.","",
     "work-roofers-laying-underlay",
     ["Fully insured team",G,"24/7 emergency line","Clear, upfront quotes"],
     [("tool","Repairs to full re-roofs","Leaks, slates, tiles, flat roofs and complete new roofs."),("home","Roofline and chimneys","UPVC gutters, fascia and soffits, plus chimney repairs and lead work."),("shield","Guaranteed in writing","Every completed project comes with a 10 year written guarantee.")],
     ["work-roofers-laying-underlay","work-white-fascia-soffit-gutter-house","work-chimney-stack-lead-flashing-01","work-roof-relay-before-after-01"], HOME_FAQ,
     "Roofers Dublin | Roof Repairs, Gutters & Chimneys | Safeway Roofing","Roofers covering all of Dublin: roof repairs, new roofs, flat roofs, gutters and chimneys. Fully insured with a 10 year written guarantee. Call 087 485 8556."),
- LP("drone-roof-inspection","Drone roof inspection","See your roof <span class='red'>before</span> we quote.","Drone roof inspections across Dublin, Kildare and Wicklow. HD photos and video of your roof, with no ladders and nothing missed, then straight advice on what needs doing.","Drone Roof Inspections",
+ LP("drone-roof-inspection","Drone roof inspection","See your roof <span class='red'>before</span> we quote.","Drone roof inspections across Dublin, Meath, Louth, Kildare and Wicklow. HD photos and video of your roof, with no ladders and nothing missed, then straight advice on what needs doing.","Drone Roof Inspections",
     "svc-drone-inspection",
     ["HD photos and video","Safe, ladder-free","Fully insured team","Clear, upfront quotes"],
     [("cam","See it for yourself","HD photos and video of slates, tiles, ridges, valleys, flashing and chimneys."),("shield","Safe and quick","No ladders on your walls and nothing missed on awkward roofs."),("doc","Straight advice","We show you what we found and quote clearly for anything that needs doing.")],
     ["work-terracotta-ridge-hip-tiles","work-terracotta-tile-roof-valley","work-roof-stripped-battens-gutter-view","work-chimney-lead-flashing-slate-roof"], SVC["drone-roof-inspections"]["faqs"],
-    "Drone Roof Inspection Dublin, Kildare & Wicklow | Safeway Roofing","Drone roof inspections in Dublin, Kildare and Wicklow: HD photos and video, ladder-free, from a fully insured roofing team. Call 087 485 8556."),
+    "Drone Roof Inspection Dublin, Meath, Louth, Kildare & Wicklow | Safeway Roofing","Drone roof inspections in Dublin, Meath, Louth, Kildare and Wicklow: HD photos and video, ladder-free, from a fully insured roofing team. Call 087 485 8556."),
  LP("roofers-kildare","Roofers Kildare","Roofers in Kildare for repairs, gutters &amp; <span class='red'>chimneys.</span>","From Maynooth, Leixlip and Celbridge to Naas, Newbridge and Athy. Fully insured, with a clear quote before any work starts.","","work-white-fascia-soffit-gutter-house",
     ["Fully insured team",G,"24/7 emergency line","Clear, upfront quotes"],
     [("tool","Repairs to full re-roofs","Leaks, slates, tiles, flat roofs and complete new roofs."),("home","Roofline and chimneys","UPVC gutters, fascia and soffits, plus chimney repairs and lead work."),("shield","Guaranteed in writing","Every completed project comes with a 10 year written guarantee.")],
@@ -785,7 +791,7 @@ def lp_page(L):
         cards = "".join(f'<div class="card rv"><div class="ic">{ic(i)}</div><h3>{e(t)}</h3><p>{e(p)}</p></div>' for i,t,p in L["cards"])
         strip = "".join(f"<li>{ic('check')} {e(b)}</li>" for b in L["bullets"])
         return f'''<section class="hero"><img class="hero-bg" src="{r}assets/img/{L["bg"]}.webp" alt="" fetchpriority="high"><div class="hero-stripe"></div>
-<div class="wrap"><div><span class="pill"><span class="stars">★★★★★</span> Trusted by homeowners in Dublin, Kildare &amp; Wicklow</span><br>
+<div class="wrap"><div><span class="pill"><span class="stars">★★★★★</span> Trusted by homeowners in Dublin, Meath, Louth, Kildare &amp; Wicklow</span><br>
 <span class="eyebrow">{e(L["kw"])}</span><h1>{L["h1"]}</h1><p class="sub">{e(L["sub"])}</p>{ticks(L["bullets"])}
 <div class="btn-row"><a class="btn btn-red" href="tel:{TEL}">{ic("phone")} Call {PHONE}</a><a class="btn btn-wa" href="https://wa.me/{WA}" target="_blank" rel="noopener">{ic("wa")} WhatsApp a photo</a></div></div>
 <div id="quote">{form(r,"lp-"+L["slug"],title="Get your quote",sub="Fill this in and we will come back to you with a clear, no-obligation quote.",service=L["service"],message=False,h="h2")}</div></div></section>
@@ -801,21 +807,21 @@ def lp_page(L):
 
 # ------------------------------------------------------------------ build
 page("", "Roofing, Guttering & Chimney Repairs Dublin | Safeway Roofing & Chimneys",
-     "Safeway Roofing & Chimneys: roof repairs, new roofs, flat roofs, gutters, fascia and chimney repairs across Dublin, Kildare and Wicklow. Fully insured. 10 year written guarantee. Call 087 485 8556.",
+     "Safeway Roofing & Chimneys: roof repairs, new roofs, flat roofs, gutters, fascia and chimney repairs across Dublin, Meath, Louth, Kildare and Wicklow. Fully insured. 10 year written guarantee. Call 087 485 8556.",
      home, faqs=HOME_FAQ)
-page("about-us/", "About Us | Safeway Roofing & Chimneys, Dublin", "Meet Safeway Roofing & Chimneys: a fully insured local team looking after roofs, gutters and chimneys across Dublin, Kildare and Wicklow.", about, crumbs=[("About Us","about-us/")])
-page("our-services/", "Roofing, Guttering & Chimney Services | Safeway Roofing & Chimneys", "New roofs, roof repairs, flat roofs, UPVC gutters, fascia and soffits, chimney repairs, roof cleaning and more across Dublin, Kildare and Wicklow.", services_index, crumbs=[("Our Services","our-services/")])
+page("about-us/", "About Us | Safeway Roofing & Chimneys, Dublin", "Meet Safeway Roofing & Chimneys: a fully insured local team looking after roofs, gutters and chimneys across Dublin, Meath, Louth, Kildare and Wicklow.", about, crumbs=[("About Us","about-us/")])
+page("our-services/", "Roofing, Guttering & Chimney Services | Safeway Roofing & Chimneys", "New roofs, roof repairs, flat roofs, UPVC gutters, fascia and soffits, chimney repairs, roof cleaning and more across Dublin, Meath, Louth, Kildare and Wicklow.", services_index, crumbs=[("Our Services","our-services/")])
 for s in SERVICES:
     p = f"our-services/{s['slug']}/"
-    page(p, f"{s['name']} Dublin, Kildare & Wicklow | Safeway Roofing", s["meta"], service_page(s), faqs=s["faqs"], crumbs=[("Our Services","our-services/"),(s["name"],p)])
+    page(p, f"{s['name']} Dublin, Meath, Louth, Kildare & Wicklow | Safeway Roofing", s["meta"], service_page(s), faqs=s["faqs"], crumbs=[("Our Services","our-services/"),(s["name"],p)])
 page("our-work/", "Our Work | Recent Roofing Projects | Safeway Roofing & Chimneys", "Photos of recent Safeway Roofing & Chimneys projects: re-roofs, roof repairs, chimneys, flat roofs, fascia, soffits and gutters.", work, crumbs=[("Our Work","our-work/")])
-page("areas-we-cover/", "Areas We Cover | Dublin, Kildare & Wicklow | Safeway Roofing", "Safeway Roofing & Chimneys covers North and South Dublin, Kildare and Wicklow. Check your town and request a quote.", areas, crumbs=[("Areas We Cover","areas-we-cover/")])
+page("areas-we-cover/", "Areas We Cover | Dublin, Meath, Louth, Kildare & Wicklow | Safeway Roofing", "Safeway Roofing & Chimneys covers North and South Dublin, Meath, Louth, Kildare and Wicklow. Check your town and request a quote.", areas, crumbs=[("Areas We Cover","areas-we-cover/")])
 for k, v in COUNTIES.items():
     p = f"areas-we-cover/{k}/"
     page(p, COUNTY_SEO[k]["title"], COUNTY_SEO[k]["meta"], county_page(k), faqs=COUNTY_SEO[k]["faq"], crumbs=[("Areas We Cover","areas-we-cover/"),(v[0],p)])
-page("reviews/", "Reviews | Safeway Roofing & Chimneys", "What homeowners across Dublin, Kildare and Wicklow say about Safeway Roofing & Chimneys.", reviews, crumbs=[("Reviews","reviews/")])
-page("contact-us/", "Contact Us | Get Your Quote | Safeway Roofing & Chimneys", "Contact Safeway Roofing & Chimneys on 087 485 8556 or request a quote online. 24/7 emergency line for Dublin, Kildare and Wicklow.", contact, faqs=CONTACT_FAQ, crumbs=[("Contact Us","contact-us/")])
-page("blog/", "Blog | Roofing Tips & Advice | Safeway Roofing & Chimneys", "Roofing tips and advice from Safeway Roofing & Chimneys: roof repairs, gutters, chimneys and keeping your home dry in Dublin, Kildare and Wicklow.", blog, crumbs=[("Blog","blog/")])
+page("reviews/", "Reviews | Safeway Roofing & Chimneys", "What homeowners across Dublin, Meath, Louth, Kildare and Wicklow say about Safeway Roofing & Chimneys.", reviews, crumbs=[("Reviews","reviews/")])
+page("contact-us/", "Contact Us | Get Your Quote | Safeway Roofing & Chimneys", "Contact Safeway Roofing & Chimneys on 087 485 8556 or request a quote online. 24/7 emergency line for Dublin, Meath, Louth, Kildare and Wicklow.", contact, faqs=CONTACT_FAQ, crumbs=[("Contact Us","contact-us/")])
+page("blog/", "Blog | Roofing Tips & Advice | Safeway Roofing & Chimneys", "Roofing tips and advice from Safeway Roofing & Chimneys: roof repairs, gutters, chimneys and keeping your home dry in Dublin, Meath, Louth, Kildare and Wicklow.", blog, crumbs=[("Blog","blog/")])
 page("privacy-policy/", "Privacy Policy | Safeway Roofing & Chimneys", "How Safeway Roofing & Chimneys collects, uses and protects your personal information.", privacy, crumbs=[("Privacy Policy","privacy-policy/")])
 page("thank-you/", "Thank You | Safeway Roofing & Chimneys", "Your quote request has been sent to Safeway Roofing & Chimneys.", thanks, index=False, body_attr=" data-thanks")
 for L in LPS:
