@@ -481,3 +481,4 @@ button.btn-ghost{background:transparent}
 .f-bot .credit img{height:52px}
 .svc-list .card h3{font-size:1.3rem;margin-bottom:8px}
 .svc-list .card p{margin-bottom:14px}
+@media (max-width:400px){.tb-flags{gap:4px}.flag img{width:21px;height:14px}.topbar{font-size:.7rem}.topbar .wrap{gap:6px}}

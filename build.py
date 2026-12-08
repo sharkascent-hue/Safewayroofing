@@ -14,7 +14,7 @@ EMAIL = "safewayroofing.chimneys@gmail.com"
 ADDR = "51 Bracken Road, Dublin, D18 CV48"
 FB = "https://www.facebook.com/profile.php?id=61596233412199"
 IG = "https://www.instagram.com/safewayroofing.chimneys"
-V = "32"
+V = "34"
 e = html.escape
 
 ICON = {
@@ -365,7 +365,7 @@ def flag(slug, name, r):
             f'<span>{name}</span></span>')
 def FLAGS(r):
     return ('<span class="tb-flags" role="img" aria-label="Serving Dublin, Meath, Louth, Kildare and Wicklow">'
-            + flag("dublin", "Dublin", r) + flag("kildare", "Kildare", r) + flag("wicklow", "Wicklow", r) + '</span>')
+            + flag("dublin", "Dublin", r) + flag("meath", "Meath", r) + flag("louth", "Louth", r) + flag("kildare", "Kildare", r) + flag("wicklow", "Wicklow", r) + '</span>')
 
 def header(r, path, lp=False):
     top = f'''<div class="topbar"><div class="wrap"><span><i class="pulse"></i>10 year written guarantee<span class="hide-m"> with every completed project</span></span>
