@@ -5,7 +5,7 @@
 
 COUNTY_SEO = {
 "kildare": {
- "title": "Roofers Kildare | Roof Repairs, Fascia & Gutters | Safeway Roofing",
+ "title": "Roofers Kildare | Roof Repairs, Fascia & Gutters | Safeway",
  "meta": "Roofers in Kildare: roof repairs, fascia & soffits, gutter repairs, flat roofs, lead flashing and chimneys in Naas, Newbridge, Maynooth, Celbridge & Leixlip. Fully insured. Call 087 485 8556.",
  "h1": "Roofers in Kildare: roof repairs, fascia, gutters &amp; chimneys.",
  "intro": [
@@ -30,7 +30,7 @@ COUNTY_SEO = {
  ],
 },
 "dublin": {
- "title": "Roofers Dublin | Roof Repairs, Gutters & Chimneys | Safeway Roofing",
+ "title": "Roofers Dublin | Roof Repairs, Gutters & Chimneys | Safeway",
  "meta": "Roofers in Dublin: roof repairs, gutter repairs, fascia & soffits, flat roofs, chimney repairs and repointing across north and south Dublin. Fully insured, based in Sandyford. Call 087 485 8556.",
  "h1": "Roofers in Dublin: roof repairs, gutters &amp; chimney repairs.",
  "intro": [
@@ -55,7 +55,7 @@ COUNTY_SEO = {
  ],
 },
 "wicklow": {
- "title": "Roofers Wicklow | Roof Repairs, Gutters & Chimneys | Safeway Roofing",
+ "title": "Roofers Wicklow | Roof Repairs, Gutters & Chimneys | Safeway",
  "meta": "Roofers in Wicklow: roof repairs, storm damage, gutters, fascia & soffits, flat roofs and chimney repairs in Bray, Greystones, Wicklow Town, Arklow and Blessington. Fully insured. Call 087 485 8556.",
  "h1": "Roofers in Wicklow: roof repairs, gutters &amp; chimney repairs.",
  "intro": [
@@ -79,7 +79,7 @@ COUNTY_SEO = {
 },
 
 "meath": {
- "title": "Roofers Meath | Roof Repairs, Fascia & Gutters | Safeway Roofing",
+ "title": "Roofers Meath | Roof Repairs, Fascia & Gutters | Safeway",
  "meta": "Roofers in Meath: roof repairs, fascia & soffits, gutter repairs, flat roofs and chimney repairs in Navan, Ashbourne, Ratoath, Dunboyne, Trim and Kells. Fully insured. Call 087 485 8556.",
  "h1": "Roofers in Meath: roof repairs, fascia, gutters &amp; chimneys.",
  "intro": [
@@ -103,7 +103,7 @@ COUNTY_SEO = {
  ],
 },
 "louth": {
- "title": "Roofers Louth | Roof Repairs Drogheda & Dundalk | Safeway Roofing",
+ "title": "Roofers Louth | Roof Repairs Drogheda & Dundalk | Safeway",
  "meta": "Roofers in Louth: roof repairs, gutters, fascia & soffits, flat roofs and chimney repairs in Drogheda, Dundalk, Ardee and surrounding areas. Fully insured. Call 087 485 8556.",
  "h1": "Roofers in Louth: roof repairs in Drogheda, Dundalk &amp; Ardee.",
  "intro": [

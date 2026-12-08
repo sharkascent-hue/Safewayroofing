@@ -14,7 +14,7 @@ EMAIL = "safewayroofing.chimneys@gmail.com"
 ADDR = "51 Bracken Road, Dublin, D18 CV48"
 FB = "https://www.facebook.com/profile.php?id=61596233412199"
 IG = "https://www.instagram.com/safewayroofing.chimneys"
-V = "34"
+V = "36"
 e = html.escape
 
 ICON = {
@@ -448,14 +448,15 @@ INTRO = ('<div class="intro-scr" aria-hidden="true"><div class="intro-c"><div cl
   '<div class="intro-word"><i style="--i:0">S</i><i style="--i:1">A</i><i style="--i:2">F</i><i style="--i:3">E</i><i style="--i:4">W</i><i style="--i:5">A</i><i style="--i:6">Y</i></div><div class="intro-sub">Roofing &amp; Chimneys</div></div></div>')
 PAGES = []  # (path, indexable)
 
-def page(path, title, desc, body, lp=False, faqs=None, crumbs=None, index=True, body_attr="", ogimg="og.jpg"):
+def page(path, title, desc, body, lp=False, faqs=None, crumbs=None, index=True, body_attr="", ogimg="og.jpg", extra_ld=None):
     depth = path.count("/")
     r = "../" * depth
     canon = DOMAIN + path
-    ld = [{"@context":"https://schema.org","@type":"RoofingContractor","name":NAME,"url":DOMAIN,"telephone":TEL,"email":EMAIL,
+    ld = [{"@context":"https://schema.org","@type":"RoofingContractor","@id":DOMAIN+"#business","name":NAME,"url":DOMAIN,"telephone":TEL,"email":EMAIL,
            "image":DOMAIN+"assets/img/og.jpg","logo":DOMAIN+"assets/img/logo-512.png",
            "address":{"@type":"PostalAddress","streetAddress":"51 Bracken Road","addressLocality":"Dublin","postalCode":"D18 CV48","addressCountry":"IE"},
            "areaServed":["Dublin","Meath","Louth","Kildare","Wicklow"],"sameAs":[FB,IG]}]
+    if extra_ld: ld += extra_ld
     if faqs:
         ld.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs]})
     if crumbs:
@@ -477,8 +478,8 @@ def page(path, title, desc, body, lp=False, faqs=None, crumbs=None, index=True, 
 <meta name="twitter:card" content="summary_large_image">
 {'' if lp else f'<link rel="preload" as="image" href="{r}assets/img/logo-192.png">'}
 <link rel="icon" type="image/png" href="{r}assets/img/favicon-48.png"><link rel="apple-touch-icon" href="{r}assets/img/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,600;0,700;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="{r}assets/fonts/Barlow-800-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{r}assets/fonts/Inter-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{r}assets/style.css?v={V}">
 <script>(function(d){{d.className+=' js';{"" if lp else INTRO_JS}}})(document.documentElement)</script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
@@ -621,6 +622,8 @@ def service_page(s):
 {gallery(r, s["gal"], cls="g3c" if len(s["gal"])==3 else "")}</div></section>
 <section class="sec soft"><div class="wrap"><div class="sec-head center"><span class="eyebrow">Common questions</span><h2>{e(s["nav"])}: your questions answered.</h2></div>{faq_html(s["faqs"])}</div></section>
 {quote_block(r, fid="quote-2", service=s["name"], h="Request a quote")}
+<section class="sec soft area-links"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Where we work</span><h2>{e(s["nav"])} near you.</h2></div></div>
+<div class="grid area-grid">{"".join(f'<a class="card rv" href="{r}areas-we-cover/{k}/" style="text-decoration:none"><h3>{ic("pin")} {e(s["nav"])} in {v[0]}</h3><p>{", ".join(AREAS[v[1][0]][:4])} and the rest of {"Dublin" if k=="dublin" else "County "+v[0]}.</p></a>' for k,v in COUNTIES.items())}</div></div></section>
 <section class="sec"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">More services</span><h2>Other ways we can help.</h2></div><a class="btn btn-line" href="{r}our-services/">All services {ic("arrow")}</a></div>{scards(r, rel, numbered=False)}</div></section>'''
     return body
 
@@ -806,16 +809,16 @@ def lp_page(L):
     return body
 
 # ------------------------------------------------------------------ build
-page("", "Roofing, Guttering & Chimney Repairs Dublin | Safeway Roofing & Chimneys",
+page("", "Roofers Dublin, Kildare, Meath, Louth & Wicklow | Safeway",
      "Safeway Roofing & Chimneys: roof repairs, new roofs, flat roofs, gutters, fascia and chimney repairs across Dublin, Meath, Louth, Kildare and Wicklow. Fully insured. 10 year written guarantee. Call 087 485 8556.",
      home, faqs=HOME_FAQ)
 page("about-us/", "About Us | Safeway Roofing & Chimneys, Dublin", "Meet Safeway Roofing & Chimneys: a fully insured local team looking after roofs, gutters and chimneys across Dublin, Meath, Louth, Kildare and Wicklow.", about, crumbs=[("About Us","about-us/")])
-page("our-services/", "Roofing, Guttering & Chimney Services | Safeway Roofing & Chimneys", "New roofs, roof repairs, flat roofs, UPVC gutters, fascia and soffits, chimney repairs, roof cleaning and more across Dublin, Meath, Louth, Kildare and Wicklow.", services_index, crumbs=[("Our Services","our-services/")])
+page("our-services/", "Roofing, Guttering & Chimney Services | Safeway Roofing", "New roofs, roof repairs, flat roofs, UPVC gutters, fascia and soffits, chimney repairs, roof cleaning and more across Dublin, Meath, Louth, Kildare and Wicklow.", services_index, crumbs=[("Our Services","our-services/")])
 for s in SERVICES:
     p = f"our-services/{s['slug']}/"
-    page(p, f"{s['name']} Dublin, Meath, Louth, Kildare & Wicklow | Safeway Roofing", s["meta"], service_page(s), faqs=s["faqs"], crumbs=[("Our Services","our-services/"),(s["name"],p)])
-page("our-work/", "Our Work | Recent Roofing Projects | Safeway Roofing & Chimneys", "Photos of recent Safeway Roofing & Chimneys projects: re-roofs, roof repairs, chimneys, flat roofs, fascia, soffits and gutters.", work, crumbs=[("Our Work","our-work/")])
-page("areas-we-cover/", "Areas We Cover | Dublin, Meath, Louth, Kildare & Wicklow | Safeway Roofing", "Safeway Roofing & Chimneys covers North and South Dublin, Meath, Louth, Kildare and Wicklow. Check your town and request a quote.", areas, crumbs=[("Areas We Cover","areas-we-cover/")])
+    page(p, f"{s['name'].replace('Elite ','').replace('/Ridge',' & Ridge')} Dublin & Kildare | Safeway Roofing", s["meta"], service_page(s), faqs=s["faqs"], extra_ld=[{"@context":"https://schema.org","@type":"Service","name":s["name"],"serviceType":s["name"],"description":s["meta"],"url":DOMAIN+p,"provider":{"@id":DOMAIN+"#business"},"areaServed":[{"@type":"AdministrativeArea","name":"County "+c} for c in ("Dublin","Meath","Louth","Kildare","Wicklow")]}], crumbs=[("Our Services","our-services/"),(s["name"],p)])
+page("our-work/", "Our Work | Recent Roofing Projects | Safeway Roofing", "Photos of recent Safeway Roofing & Chimneys projects: re-roofs, roof repairs, chimneys, flat roofs, fascia, soffits and gutters.", work, crumbs=[("Our Work","our-work/")])
+page("areas-we-cover/", "Areas We Cover | Dublin, Meath, Louth, Kildare & Wicklow", "Safeway Roofing & Chimneys covers North and South Dublin, Meath, Louth, Kildare and Wicklow. Check your town and request a quote.", areas, crumbs=[("Areas We Cover","areas-we-cover/")])
 for k, v in COUNTIES.items():
     p = f"areas-we-cover/{k}/"
     page(p, COUNTY_SEO[k]["title"], COUNTY_SEO[k]["meta"], county_page(k), faqs=COUNTY_SEO[k]["faq"], crumbs=[("Areas We Cover","areas-we-cover/"),(v[0],p)])
