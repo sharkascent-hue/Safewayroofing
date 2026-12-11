@@ -14,7 +14,7 @@ EMAIL = "safewayroofing.chimneys@gmail.com"
 ADDR = "51 Bracken Road, Dublin, D18 CV48"
 FB = "https://www.facebook.com/profile.php?id=61596233412199"
 IG = "https://www.instagram.com/safewayroofing.chimneys"
-V = "36"
+V = "38"
 e = html.escape
 
 ICON = {
@@ -133,6 +133,11 @@ WORK = [
  ("work-gable-fascia-replacement-ladders","Gable fascia replacement under way","line"),
 ]
 CAP = {f: c for f, c, _ in WORK}
+VANS = [
+ ("van-job-terrace","Roof repair on a terraced house","38% 70%"),
+ ("van-job-semi","Re-roof under way on a semi-detached house","35% 80%"),
+ ("van-job-bungalow","Roof job on a bungalow","75% 70%"),
+]
 CATS = [("all","All work"),("roof","Roofing"),("line","Fascia, soffits & gutters"),("chim","Chimneys & lead"),("flat","Flat roofs"),("ba","Before & after")]
 
 def S(slug, name, short, img, h1, meta, intro, proc, steps, faqs, gal, nav=None):
@@ -540,6 +545,11 @@ def home(r):
 <div id="quote">{form(r,"hero-quote",title="Get your quote",sub="Tell us what is wrong and where you are. We will come back to you with a clear quote.",message=False)}</div>
 </div></section>
 <div class="mq" aria-hidden="true"><div class="mq-t">{mq}{mq}</div></div>
+<section class="vans"><div class="wrap">
+<div class="vans-head"><div><span class="eyebrow">Safeway on the job</span><h2>You'll see our vans <span class="red">all over the place.</span></h2></div>
+<p>Real jobs, real crew, right across Dublin, Meath, Louth, Kildare and Wicklow. Fully insured, with a 10 year written guarantee.</p></div>
+<div class="vans-row">{"".join(f'<button type="button" class="van-card gi rv" data-full="{r}assets/img/{f}.webp" data-cap="{e(c)}" aria-label="View photo: {e(c)}"><img src="{r}assets/img/{f}-sm.webp" alt="{e(c)}" loading="lazy" decoding="async" style="object-position:{pos}"><span class="van-cap">{e(c)}</span></button>' for f,c,pos in VANS)}</div>
+</div></section>
 
 <section class="sec"><div class="wrap split media-first"><div class="rv"><span class="eyebrow">Meet Safeway</span><h2>Roofing &amp; guttering help right when your home <span class="red">needs it.</span></h2>
 <p class="lead">{e(NAME)} is a local roofing and chimney specialist covering Dublin, Meath, Louth, Kildare and Wicklow, with expertise in roofs, gutters and chimney repairs.</p>

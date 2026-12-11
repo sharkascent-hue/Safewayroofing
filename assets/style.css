@@ -602,3 +602,22 @@ button.btn-ghost{background:transparent}
 .area-grid .card{padding:22px}
 @media (max-width:1100px){.area-grid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:560px){.area-grid{grid-template-columns:1fr;gap:10px}.area-grid .card{padding:16px 18px}.area-grid .card p{font-size:.92rem}}
+/* homepage "Safeway on the job" van photos */
+.vans{background:var(--ink);color:#fff;padding:clamp(44px,6vw,80px) 0}
+.vans-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:30px}
+.vans-head h2{color:#fff;margin:0;max-width:16ch}
+.vans-head p{color:var(--muted-d);max-width:44ch;margin:0}
+.vans-row{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:18px}
+.van-card{position:relative;border:0;padding:0;border-radius:var(--r);overflow:hidden;cursor:zoom-in;background:#222;aspect-ratio:4/3.2;box-shadow:0 20px 44px -16px rgba(0,0,0,.7);outline:3px solid rgba(255,255,255,.08)}
+.van-card img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.van-card:hover img{transform:scale(1.05)}
+.van-card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.65),transparent 40%)}
+.van-cap{position:absolute;left:16px;bottom:14px;z-index:1;font-family:var(--head);font-weight:700;font-size:1.05rem;text-align:left;color:#fff;display:flex;align-items:center;gap:8px}
+.van-cap::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(217,31,38,.35)}
+@media (max-width:860px){
+ .vans-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -20px;padding:0 20px 6px;scrollbar-width:none}
+ .vans-row::-webkit-scrollbar{display:none}
+ .van-card{flex:0 0 86%;scroll-snap-align:center;aspect-ratio:4/3.3}
+ .vans-head{margin-bottom:20px}
+}
+@media (min-width:861px){.vans-row{grid-template-columns:1.3fr 1fr 1fr;align-items:stretch}.van-card{aspect-ratio:auto;height:440px}}
