@@ -14,7 +14,7 @@ EMAIL = "safewayroofing.chimneys@gmail.com"
 ADDR = "51 Bracken Road, Dublin, D18 CV48"
 FB = "https://www.facebook.com/profile.php?id=61596233412199"
 IG = "https://www.instagram.com/safewayroofing.chimneys"
-V = "38"
+V = "39"
 e = html.escape
 
 ICON = {
@@ -403,7 +403,7 @@ def header(r, path, lp=False):
 <div class="hdr-cta"><a class="hdr-phone" href="tel:{TEL}" aria-label="Call {PHONE}">{ic("phone")} <span>{PHONE}</span></a><a class="btn btn-red hide-m" href="{r}contact-us/#quote">Get your quote</a>
 <button class="burger" data-menu="open" aria-label="Open menu">{ic("menu")}</button></div></div></header>
 <div class="mnav" id="mnav"><div class="mnav-top">{brand}<button class="burger" style="display:inline-flex" data-menu="close" aria-label="Close menu">{ic("x")}</button></div>
-{m}<div class="btn-row"><a class="btn btn-red" href="{r}contact-us/#quote">Get your quote</a><a class="btn btn-ghost" href="tel:{TEL}">{ic("phone")} Call {PHONE}</a><a class="btn btn-wa" href="https://wa.me/{WA}">{ic("wa")} WhatsApp us</a></div></div>'''
+{m}<div class="btn-row"><a class="btn btn-red" href="{r}contact-us/#quote">Get your quote</a><a class="btn btn-ghost" href="tel:{TEL}">{ic("phone")} Call {PHONE}</a><a class="btn btn-wa" href="https://wa.me/{WA}">{ic("wa")} WhatsApp us</a><a class="btn fb-btn" href="{FB}" target="_blank" rel="noopener">{ic("fb")} Facebook</a></div></div>'''
 
 CERTS = lambda r: f'<section class="certs"><div class="wrap"><span class="eyebrow">Qualified, registered &amp; fully insured</span><div class="certrow"><img src="{r}assets/img/cro-registered.webp" alt="Registered with the Companies Registration Office (CRO)" loading="lazy"><img src="{r}assets/img/guild-master-craftsmen.webp" alt="National Guild of Master Craftsmen" loading="lazy"></div></div></section>'
 
@@ -581,6 +581,10 @@ def home(r):
 <div class="btn-row"><a class="btn btn-red" href="{r}contact-us/#quote">Get your quote {ic("arrow")}</a></div></div></div></section>
 
 <section class="sec dark"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Customer reviews</span><h2>What our customers say.</h2></div><a class="btn btn-ghost" href="{r}reviews/">Read more reviews {ic("arrow")}</a></div>{reviews_html()}</div></section>
+<section class="fb-band"><div class="wrap"><div class="fb-in rv">
+<span class="fb-ic">{ic("fb")}</span>
+<div class="fb-txt"><b>Follow Safeway on Facebook</b><span>See our latest jobs, before &amp; afters and roofing tips.</span></div>
+<a class="btn fb-btn" href="{FB}" target="_blank" rel="noopener">{ic("fb")} Follow us on Facebook</a></div></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Areas we cover</span><h2>Dublin, Meath, Louth, Kildare &amp; Wicklow.</h2></div>
 <div><p style="margin:0;font-weight:600">Do we cover your area?</p><form class="acheck" data-area style="margin-top:8px"><input name="q" aria-label="Your town or area" placeholder="Type your town, e.g. Naas"><button class="btn btn-red" type="submit">Check</button></form><p class="acheck-out" aria-live="polite"></p></div></div>
@@ -695,6 +699,7 @@ def contact(r):
 <section class="sec" id="quote-sec"><div class="wrap split" style="align-items:start"><div class="rv"><span class="eyebrow">Contact details</span><h2>Talk to <span class="red">Safeway.</span></h2>
 <ul class="contact-list" style="margin-top:20px"><li><span class="ic">{ic("phone")}</span><div><b>Phone number · 24/7 emergency</b><a href="tel:{TEL}">{PHONE}</a></div></li>
 <li><span class="ic">{ic("wa")}</span><div><b>WhatsApp</b><a href="https://wa.me/{WA}" target="_blank" rel="noopener">Send us a photo of the job</a></div></li>
+<li><span class="ic" style="background:#1877f2">{ic("fb")}</span><div><b>Facebook</b><a href="{FB}" target="_blank" rel="noopener">Follow Safeway Roofing &amp; Chimneys</a></div></li>
 <li><span class="ic">{ic("mail")}</span><div><b>Email address</b><a href="mailto:{EMAIL}">{EMAIL}</a></div></li>
 <li><span class="ic">{ic("pin")}</span><div><b>Location</b><span style="font-weight:700;font-size:1.1rem">{ADDR}</span></div></li></ul>
 <iframe class="map" title="Map showing Safeway Roofing & Chimneys, 51 Bracken Road, Dublin 18" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=51+Bracken+Road,+Sandyford,+Dublin+D18+CV48&output=embed"></iframe></div>
